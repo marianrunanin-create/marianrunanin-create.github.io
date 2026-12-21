@@ -11,9 +11,10 @@
   <meta property="og:url" content="https://marianrunanin.sk/">
   <meta property="og:image" content="https://marianrunanin.sk/assets/og-image.jpg">
   <link rel="canonical" href="https://marianrunanin.sk/">
+  <meta name="theme-color" content="#97357c">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
-  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=open-sans:400,400i,600,700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=open-sans:300,400,400i,600,700&amp;display=swap">
   <link rel="stylesheet" href="assets/style.css">
   <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');if(l==='sk'||l==='en'){document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l}}catch(e){}</script>
   <script src="assets/main.js" defer></script>
@@ -42,329 +43,106 @@
   }
   </script>
 </head>
-<body>
+<body class="p-home">
 <a class="skip" href="#obsah"><span lang="sk">Preskočiť na obsah</span><span lang="en">Skip to content</span></a>
 
-<header class="site-header">
-  <div class="container header-inner">
-    <a class="brand" href="index.html">Marián Ruňanin</a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    <nav id="nav" class="nav" aria-label="Hlavná navigácia" data-label-sk="Hlavná navigácia" data-label-en="Main navigation">
-      <a href="index.html" aria-current="page"><span lang="sk">Úvod</span><span lang="en">Home</span></a>
-      <a href="studenti.html"><span lang="sk">Pre študentov</span><span lang="en">Students</span></a>
-      <a href="publikacie.html"><span lang="sk">Publikácie</span><span lang="en">Publications</span></a>
-      <a href="kariera.html"><span lang="sk">Kariéra</span><span lang="en">Career</span></a>
-      <a href="index.html#digitalny-ombudsman"><span lang="sk">Digitálny ombudsman</span><span lang="en">Digital Ombudsman</span></a>
-      <a href="index.html#kontakt"><span lang="sk">Kontakt</span><span lang="en">Contact</span></a>
-      <div class="lang-switch" role="group" aria-label="Jazyk / Language">
-        <button type="button" data-set-lang="sk" aria-pressed="true">SK</button>
-        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
-      </div>
-    </nav>
+<header class="side">
+  <div class="who">
+    <h1 class="name">Marián Ruňanin</h1>
+    <p class="post"><span lang="sk">Katedra teórie práva a&nbsp;filozofie práva<br>Právnická fakulta UK v&nbsp;Bratislave</span><span lang="en">Department of Legal Theory and Philosophy of Law<br>Comenius University Faculty of Law</span></p>
   </div>
+  <nav aria-label="Hlavná navigácia" data-label-sk="Hlavná navigácia" data-label-en="Main navigation">
+      <ul class="nav">
+        <li class="here"><a href="./" aria-current="page"><span lang="sk">Úvod</span><span lang="en">Home</span></a></li>
+        <li><a href="studenti.html"><span lang="sk">Pre študentov</span><span lang="en">For students</span></a></li>
+        <li><a href="publikacie.html"><span lang="sk">Publikácie</span><span lang="en">Publications</span></a></li>
+        <li><a href="kariera.html"><span lang="sk">Kariéra</span><span lang="en">Career</span></a></li>
+        <li><a href="./#digitalny-ombudsman"><span lang="sk">Digitálny ombudsman</span><span lang="en">Digital Ombudsman</span></a></li>
+        <li><a href="./#kontakt"><span lang="sk">Kontakt</span><span lang="en">Contact</span></a></li>
+      </ul>
+  </nav>
+  <p class="lang"><button type="button" data-set-lang="sk" aria-pressed="true">Slovensky</button> <button type="button" data-set-lang="en" aria-pressed="false">English</button></p>
+  <div class="photo"><img src="assets/portret-siroky.jpg" width="1400" height="922" alt="Marián Ruňanin"></div>
 </header>
 
 <main id="obsah">
+  <p class="statement" lang="sk">Učím právo na Univerzite Komenského a&nbsp;ako digitálny ombudsman rozhodujem spory ľudí s&nbsp;online platformami.</p>
+  <p class="statement" lang="en">I teach law at Comenius University and, as a digital ombudsman, decide disputes between people and online platforms.</p>
 
-  <!-- ===== Úvod ===== -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <p class="eyebrow">
-          <span lang="sk">Právnická fakulta UK · Katedra teórie práva a filozofie práva</span><span lang="en">Comenius University · Faculty of Law · Legal Theory and Philosophy of Law</span>
-        </p>
-        <h1>Marián Ruňanin</h1>
-        <p class="hero-role"><span lang="sk">vysokoškolský učiteľ a digitálny ombudsman</span><span lang="en">lecturer in law and digital ombudsman</span></p>
-        <p class="lead">
-          <span lang="sk">Právnik a ekonóm. Učím na Právnickej fakulte Univerzity Komenského a ako digitálny ombudsman rozhodujem spory používateľov s online platformami. Venujem sa slobode prejavu, regulácii digitálnych služieb (DSA) a právnej a politickej filozofii.</span><span lang="en">Lawyer and economist. I teach at the Faculty of Law of Comenius University and, as a digital ombudsman, decide disputes between users and online platforms. My work focuses on freedom of expression, the Digital Services Act (DSA) and legal and political philosophy.</span>
-        </p>
-        <ul class="profiles">
-          <li><a href="mailto:marian.runanin@flaw.uniba.sk">E-mail</a></li>
-          <li><a href="https://www.linkedin.com/in/mari%C3%A1n-ru%C5%88anin-a3080412b/" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://www.researchgate.net/profile/Marian-Runanin" rel="noopener">ResearchGate</a></li>
-          <li><a href="https://dennikn.sk/autor/marian-runanin/" rel="noopener"><span lang="sk">Blog v Denníku N</span><span lang="en">Blog (Denník N)</span></a></li>
-        </ul>
-      </div>
-      <figure class="portrait">
-        <img src="assets/portret.jpg" width="640" height="800" alt="Marián Ruňanin">
-      </figure>
-    </div>
+  <section id="univerzita">
+    <h2><span lang="sk">Na fakulte</span><span lang="en">At the faculty</span></h2>
+    <p lang="sk">Od septembra 2026 som vysokoškolským učiteľom na Katedre teórie práva a&nbsp;filozofie práva Právnickej fakulty Univerzity Komenského v&nbsp;Bratislave. Učím Teóriu práva&nbsp;I., Argumentáciu v&nbsp;práve a&nbsp;interpretáciu práva a&nbsp;Základy teórie práva a&nbsp;ústavného práva. Mám doktorát z&nbsp;teórie a&nbsp;dejín štátu a&nbsp;práva, dizertačnú prácu som napísal o&nbsp;demokracii a&nbsp;dezinformáciách.</p>
+    <p lang="en">Since September 2026 I have been a lecturer at the Department of Legal Theory and Philosophy of Law, Faculty of Law, Comenius University in Bratislava. I teach Legal Theory&nbsp;I, Legal Argumentation and Interpretation, and Foundations of Legal Theory and Constitutional Law. I hold a PhD in the theory and history of state and law; my dissertation was on democracy and disinformation.</p>
+    <p lang="sk"><a href="studenti.html#oznamy">Oznamy</a>, <a href="studenti.html#skupiny">dochádzku a&nbsp;body</a>, <a href="studenti.html#vyucba">informačné listy</a>, <a href="studenti.html#zaverecne-prace">témy záverečných prác</a> a <a href="studenti.html#faq">odpovede na časté otázky</a> nájdete na stránke <a href="studenti.html">Pre študentov</a>. Moja kancelária má číslo 613&nbsp;NB, stretnutie si <a href="studenti.html#konzultacie">dohodnite e-mailom</a>.</p>
+    <p lang="en"><a href="studenti.html#oznamy">Announcements</a>, <a href="studenti.html#skupiny">attendance and points</a>, <a href="studenti.html#vyucba">course sheets</a>, <a href="studenti.html#zaverecne-prace">thesis topics</a> and <a href="studenti.html#faq">answers to common questions</a> are on the page <a href="studenti.html">For students</a>. My office is room 613&nbsp;NB; please <a href="studenti.html#konzultacie">arrange a meeting by e-mail</a>.</p>
   </section>
 
-  <!-- ===== Dve roly: univerzita a Digitálny ombudsman ===== -->
-  <section class="roles">
-    <div class="container roles-grid">
-      <div class="role">
-        <p class="label"><span lang="sk">Univerzita</span><span lang="en">University</span></p>
-        <h2><span lang="sk">Vysokoškolský učiteľ</span><span lang="en">Lecturer in law</span></h2>
-        <p class="role-org"><span lang="sk">Katedra teórie práva a filozofie práva, Právnická fakulta Univerzity Komenského v Bratislave</span><span lang="en">Department of Legal Theory and Philosophy of Law, Faculty of Law, Comenius University in Bratislava</span></p>
-        <p><span lang="sk">Učím teóriu práva, právnu argumentáciu a interpretáciu práva – s dôrazom na to, ako ich použiť v praxi. Vo výskume sa venujem slobode prejavu, nariadeniu o digitálnych službách a dezinformáciám.</span><span lang="en">I teach legal theory, legal argumentation and interpretation, with an emphasis on how to use them in practice. My research covers freedom of expression, the Digital Services Act and disinformation.</span></p>
-        <ul class="role-facts">
-          <li><span class="k"><span lang="sk">Predmety</span><span lang="en">Courses</span></span><span><span lang="sk">Teória práva I.<br>Argumentácia v práve a interpretácia práva<br>Základy teórie práva a ústavného práva</span><span lang="en">Legal Theory I<br>Legal Argumentation and Interpretation<br>Foundations of Legal Theory and Constitutional Law</span></span></li>
-          <li><span class="k"><span lang="sk">Dizertácia</span><span lang="en">Dissertation</span></span><span><span lang="sk">Demokracia a dezinformácie (2026)</span><span lang="en">Democracy and Disinformation (2026)</span></span></li>
-          <li><span class="k"><span lang="sk">Konzultácie</span><span lang="en">Office</span></span><span><span lang="sk">kancelária č. 613 NB, po dohode e-mailom</span><span lang="en">room 613 NB, by appointment</span></span></li>
-        </ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="studenti.html"><span lang="sk">Pre študentov</span><span lang="en">For students</span></a>
-          <a class="btn" href="publikacie.html"><span lang="sk">Publikácie</span><span lang="en">Publications</span></a>
-        </div>
-      </div>
-      <div class="role" id="digitalny-ombudsman">
-        <p class="label"><span lang="sk">Sloboda prejavu online</span><span lang="en">Free speech online</span></p>
-        <h2><span lang="sk">Digitálny ombudsman</span><span lang="en">Digital Ombudsman</span></h2>
-        <p class="role-org"><span lang="sk">Ombudsman a člen správnej rady orgánu mimosúdneho riešenia sporov certifikovaného podľa čl. 21 DSA</span><span lang="en">Ombudsman and board member of an out-of-court dispute settlement body certified under Art. 21 DSA</span></p>
-        <p><span lang="sk">Zablokovali vám účet, obmedzili dosah alebo zmazali príspevok? Digitálny ombudsman nezávisle posudzuje spory medzi používateľmi a online platformami, ako sú Facebook, Instagram, YouTube, TikTok či LinkedIn.</span><span lang="en">Has your account been blocked, your reach restricted or your post removed? The Digital Ombudsman independently reviews disputes between users and online platforms such as Facebook, Instagram, YouTube, TikTok and LinkedIn.</span></p>
-        <ul class="role-facts">
-          <li><span class="k"><span lang="sk">Cena</span><span lang="en">Cost</span></span><span><span lang="sk">pre používateľov bezplatne, náklady konania znáša platforma</span><span lang="en">free for users – the platform bears the costs</span></span></li>
-          <li><span class="k"><span lang="sk">Rozhodnutie</span><span lang="en">Decision</span></span><span><span lang="sk">do 90 dní od doručenia úplnej sťažnosti</span><span lang="en">within 90 days of a complete complaint</span></span></li>
-          <li><span class="k"><span lang="sk">Certifikácia</span><span lang="en">Certified by</span></span><span><span lang="sk">Rada pre mediálne služby, platí v celej EÚ</span><span lang="en">the Slovak Media Services Council, valid across the EU</span></span></li>
-        </ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://www.digitalniombudsman.cz/sk/formular-sk" rel="noopener"><span lang="sk">Podať sťažnosť</span><span lang="en">File a complaint</span></a>
-          <a class="btn" href="https://www.digitalniombudsman.cz/sk/ako-podat-staznost" rel="noopener"><span lang="sk">Ako to funguje</span><span lang="en">How it works</span></a>
-        </div>
-        <p class="role-more"><a href="https://www.digitalniombudsman.cz/tym/mgr-marian-runanin" rel="noopener"><span lang="sk">Môj profil na stránke Digitálneho ombudsmana</span><span lang="en">My profile at the Digital Ombudsman</span></a></p>
-      </div>
-    </div>
+  <section id="digitalny-ombudsman">
+    <h2><span lang="sk">Digitálny ombudsman</span><span lang="en">Digital Ombudsman</span></h2>
+    <p lang="sk">Od roku 2025 som ombudsmanom a&nbsp;členom správnej rady <a href="https://www.digitalniombudsman.cz/sk/domov">Digitálneho ombudsmana</a>, česko-slovenského orgánu mimosúdneho riešenia sporov certifikovaného podľa čl.&nbsp;21 nariadenia o&nbsp;digitálnych službách (DSA). Ak vám Facebook, Instagram, YouTube, TikTok či LinkedIn zablokoval účet, obmedzil dosah alebo zmazal príspevok, môžete sa naň obrátiť.</p>
+    <p lang="en">Since 2025 I have been an ombudsman and board member of the <a href="https://www.digitalniombudsman.cz/sk/domov">Digital Ombudsman</a>, a Czech-Slovak out-of-court dispute settlement body certified under Article&nbsp;21 of the Digital Services Act (DSA). If Facebook, Instagram, YouTube, TikTok or LinkedIn has blocked your account, restricted your reach or removed your post, you can turn to it.</p>
+    <p lang="sk">Pre používateľov je konanie bezplatné, náklady znáša platforma. Rozhodnutie dostanete do 90&nbsp;dní od doručenia úplnej sťažnosti. Certifikáciu udelila Rada pre mediálne služby a&nbsp;platí v&nbsp;celej Európskej únii.</p>
+    <p lang="en">The procedure is free for users; the platform bears the costs. You receive a decision within 90&nbsp;days of a complete complaint. The certification was granted by the Slovak Media Services Council and is valid across the European Union.</p>
+    <p lang="sk"><a href="https://www.digitalniombudsman.cz/sk/formular-sk"><b>Podať sťažnosť</b></a>, <a href="https://www.digitalniombudsman.cz/sk/ako-podat-staznost">ako konanie prebieha</a>, <a href="https://www.digitalniombudsman.cz/tym/mgr-marian-runanin">môj profil ombudsmana</a></p>
+    <p lang="en"><a href="https://www.digitalniombudsman.cz/sk/formular-sk"><b>File a complaint</b></a>, <a href="https://www.digitalniombudsman.cz/sk/ako-podat-staznost">how the procedure works</a>, <a href="https://www.digitalniombudsman.cz/tym/mgr-marian-runanin">my ombudsman profile</a></p>
   </section>
 
-  <!-- ===== O mne ===== -->
-  <section class="section" id="o-mne">
-    <div class="container split">
-      <div class="prose">
-        <h2><span lang="sk">O mne</span><span lang="en">About</span></h2>
-        <div lang="sk">
-          <p>Som právnik a ekonóm s doktorátom z teórie a dejín štátu a práva. Od septembra 2026 pôsobím ako vysokoškolský učiteľ na Katedre teórie práva a filozofie práva Právnickej fakulty Univerzity Komenského v Bratislave, kde učím teóriu práva, právnu argumentáciu a interpretáciu práva a ich uplatnenie v praxi.</p>
-          <p>Vo výskume sa venujem najmä slobode prejavu a nariadeniu o digitálnych službách (DSA) – moderácii obsahu na online platformách, dezinformáciám a ústavným limitom zásahov štátu do prejavu. Pohybujem sa na pomedzí práva, ekonómie a právnej a politickej filozofie a zaoberám sa aj základnými právami a slobodami.</p>
-          <p>Od roku 2025 som digitálnym ombudsmanom a členom správnej rady Digitálneho ombudsmana – česko-slovenského orgánu mimosúdneho riešenia sporov certifikovaného podľa čl. 21 DSA, ktorý rozhoduje spory medzi používateľmi a online platformami.</p>
-          <p>Akademickú prácu dopĺňajú skúsenosti z praxe, najmä z práva územného plánovania, stavebného a finančného práva. Pôsobil som v Národnej rade SR ako asistent poslancov Vladimíry Marcinkovej a Tomáša Lehotského, na ministerstve, v advokácii a v ombudsmanských inštitúciách. Ako právny analytik som spolupracoval s Útvarom mestských stratégií a analýz Hlavného mesta SR Bratislavy a v tejto spolupráci pokračujem. O týchto témach píšem aj pre odborný časopis Expert pre stavebné úrady.</p>
-        </div>
-        <div lang="en">
-          <p>I am a lawyer and economist with a PhD in the theory and history of state and law. Since September 2026 I have been a lecturer at the Department of Legal Theory and Philosophy of Law, Faculty of Law, Comenius University in Bratislava, where I teach legal theory, legal argumentation and interpretation, and how to apply them in practice.</p>
-          <p>My research focuses on freedom of expression and the Digital Services Act (DSA) – content moderation on online platforms, disinformation and the constitutional limits of state interference with speech. I work at the intersection of law, economics and legal and political philosophy and also study fundamental rights and freedoms.</p>
-          <p>Since 2025 I have served as a digital ombudsman and board member of the Digital Ombudsman – a Czech-Slovak out-of-court dispute settlement body certified under Article 21 of the DSA, which decides disputes between users and online platforms.</p>
-          <p>My academic work is complemented by practical experience, mainly in spatial planning, building and financial law. I worked in the Slovak Parliament as an assistant to MPs Vladimíra Marcinková and Tomáš Lehotský, at a ministry, in a law firm and in ombudsman institutions. As a legal analyst I worked with the Urban Strategies and Analyses Unit of the City of Bratislava, a cooperation that continues. I also write on these topics for the professional journal Expert pre stavebné úrady.</p>
-        </div>
-      </div>
-      <aside>
-        <p class="label"><span lang="sk">Výskumné záujmy</span><span lang="en">Research interests</span></p>
-        <p class="tags"><span lang="sk">Sloboda prejavu, nariadenie o digitálnych službách (DSA), moderácia obsahu na platformách, dezinformácie, právna a politická filozofia, právo a ekonómia, ústavné a parlamentné právo.</span><span lang="en">Freedom of expression, the Digital Services Act (DSA), platform content moderation, disinformation, legal and political philosophy, law and economics, constitutional and parliamentary law.</span></p>
-        <p class="label"><span lang="sk">Odborné zameranie</span><span lang="en">Expertise</span></p>
-        <p class="tags"><span lang="sk">Právo územného plánovania, stavebné právo, finančné a daňové právo, právo samospráv, základné práva a slobody, právna argumentácia a interpretácia, tvorba právnych predpisov.</span><span lang="en">Spatial planning law, building law, financial and tax law, local government law, fundamental rights, legal argumentation and interpretation, legislative drafting.</span></p>
-        <p class="label"><span lang="sk">V skratke</span><span lang="en">At a glance</span></p>
-        <dl class="facts">
-          <div>
-            <dt><span lang="sk">Meno a priezvisko</span><span lang="en">Name</span></dt>
-            <dd>Marián Ruňanin</dd>
-          </div>
-          <div>
-            <dt><span lang="sk">Pracovisko</span><span lang="en">Affiliation</span></dt>
-            <dd><span lang="sk">Katedra teórie práva a filozofie práva, Právnická fakulta UK</span><span lang="en">Department of Legal Theory and Philosophy of Law, Faculty of Law, Comenius University</span></dd>
-          </div>
-          <div>
-            <dt><span lang="sk">Funkcia</span><span lang="en">Office held</span></dt>
-            <dd><span lang="sk">Digitálny ombudsman, člen správnej rady</span><span lang="en">Digital Ombudsman, board member</span></dd>
-          </div>
-          <div>
-            <dt><span lang="sk">Jazyky</span><span lang="en">Languages</span></dt>
-            <dd><span lang="sk">slovenčina, rusínčina, angličtina, nemčina</span><span lang="en">Slovak, Rusyn, English, German</span></dd>
-          </div>
-        </dl>
-      </aside>
-    </div>
+  <section id="vyskum">
+    <h2><span lang="sk">Výskum</span><span lang="en">Research</span></h2>
+    <p lang="sk">Venujem sa najmä slobode prejavu a&nbsp;nariadeniu o&nbsp;digitálnych službách: moderácii obsahu na online platformách, dezinformáciám a&nbsp;ústavným limitom zásahov štátu do prejavu. Pohybujem sa na pomedzí práva, ekonómie a&nbsp;právnej a&nbsp;politickej filozofie a&nbsp;zaoberám sa aj základnými právami a&nbsp;ústavným a&nbsp;parlamentným právom.</p>
+    <p lang="en">I work mainly on freedom of expression and the Digital Services Act: content moderation on online platforms, disinformation and the constitutional limits of state interference with speech. My work sits between law, economics and legal and political philosophy and also covers fundamental rights and constitutional and parliamentary law.</p>
+    <ul class="rows">
+      <li class="row"><div class="m">2026</div><div>Ruňanin, M.: <b>Demokracia a&nbsp;dezinformácie</b>. <span lang="sk">Dizertačná práca, školiteľ doc.&nbsp;JUDr. Martin Turčan, PhD.</span><span lang="en">PhD dissertation, supervisor doc. JUDr. Martin Turčan, PhD.</span> Bratislava: <span lang="sk">Univerzita Komenského, Právnická fakulta</span><span lang="en">Comenius University, Faculty of Law</span>, 2026, 277&nbsp;s.</div></li>
+      <li class="row"><div class="m">2025</div><div>Mazúr, J., Ruňanin, M., Jakušová, V.: <b>On the regulation of selected externalities in the modern urban environment in Slovakia: shared micromobility, short-term accommodation and outdoor advertising</b>. <em>Bratislava Law Review</em>, roč.&nbsp;9, č.&nbsp;2 (2025), s.&nbsp;33&nbsp;–&nbsp;60. <span lang="sk">Evidované v&nbsp;databázach </span><span lang="en">Indexed in </span><span lang="sk">Web of Science a&nbsp;Scopus</span><span lang="en">Web of Science and Scopus</span>.</div></li>
+      <li class="row"><div class="m"></div><div>Ruňanin, M., Sloboda, I.: <b>Medzi formálnymi požiadavkami a&nbsp;skutočnou vykonateľnosťou: analýza nedostatkov nariadenia o&nbsp;digitálnych službách v&nbsp;slovenskom právnom prostredí</b>. In: <em>Bratislavské právnické fórum 2025</em>. Bratislava: PraF UK, 2025, s.&nbsp;274&nbsp;–&nbsp;290.</div></li>
+      <li class="row"><div class="m"></div><div>Ruňanin, M.: <b>Úloha štátu pri identifikácii dezinformácií: právne limity a&nbsp;ústavné aspekty</b>. In: <em>Banskobystrické zámocké dni práva</em> (7. ročník). Banská Bystrica: Belianum, 2025, s.&nbsp;871&nbsp;–&nbsp;883.</div></li>
+    </ul>
+    <p lang="sk">Všetkých 18 vedeckých publikácií, odborné články a&nbsp;recenzie sú na stránke <a href="publikacie.html">Publikácie</a>.</p>
+    <p lang="en">All 18 academic publications, professional articles and reviews are on the page <a href="publikacie.html">Publications</a>.</p>
   </section>
 
-  <!-- ===== Vybrané publikácie ===== -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <h2><span lang="sk">Vybrané publikácie</span><span lang="en">Selected publications</span></h2>
-          <p><span lang="sk">18 vedeckých publikácií · 8 citácií · 2 v databáze Scopus · 1 vo Web of Science</span><span lang="en">18 academic publications · 8 citations · 2 indexed in Scopus · 1 in Web of Science</span></p>
-        </div>
-        <a class="more" href="publikacie.html"><span lang="sk">Všetky publikácie</span><span lang="en">All publications</span> →</a>
-      </div>
-      <ul class="rows">
-        <li>
-          <span class="when">2026</span>
-          <div>
-            <h3>Demokracia a dezinformácie</h3>
-            <p class="where"><span lang="sk">Dizertačná práca</span><span lang="en">PhD dissertation</span> · <span lang="sk">Univerzita Komenského, Právnická fakulta</span><span lang="en">Comenius University, Faculty of Law</span>, 2026, 277 s.</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">2025</span>
-          <div>
-            <h3>Úloha štátu pri identifikácii dezinformácií: právne limity a ústavné aspekty</h3>
-            <p class="where"><em>Banskobystrické zámocké dni práva</em>. Banská Bystrica: Belianum, 2025, s. 871–883.</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">2025</span>
-          <div>
-            <h3>On the regulation of selected externalities in the modern urban environment in Slovakia</h3>
-            <p class="where">s J. Mazúrom a V. Jakušovou · <em>Bratislava Law Review</em>, roč. 9, č. 2 (2025), s. 33–60 · Web of Science, Scopus</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">2025</span>
-          <div>
-            <h3>Medzi formálnymi požiadavkami a skutočnou vykonateľnosťou: analýza nedostatkov nariadenia o digitálnych službách v slovenskom právnom prostredí</h3>
-            <p class="where">s I. Slobodom · <em>Bratislavské právnické fórum 2025</em>. Bratislava: PraF UK, 2025, s. 274–290.</p>
-          </div>
-        </li>
-      </ul>
-    </div>
+  <section id="prax">
+    <h2><span lang="sk">Prax</span><span lang="en">Practice</span></h2>
+    <p lang="sk">Pracoval som v&nbsp;Národnej rade SR ako asistent poslancov Vladimíry Marcinkovej a&nbsp;Tomáša Lehotského, na ministerstve, v&nbsp;advokácii a&nbsp;v&nbsp;ombudsmanských inštitúciách. Ako právny analytik som spolupracoval s&nbsp;Útvarom mestských stratégií a&nbsp;analýz Hlavného mesta SR Bratislavy a&nbsp;v&nbsp;tejto spolupráci pokračujem. V&nbsp;praxi sa najviac venujem právu územného plánovania, stavebnému a&nbsp;finančnému právu a&nbsp;právu samospráv, o&nbsp;ktorých píšem aj do odborného časopisu <a href="https://expertprestavebneurady.dashofer.sk/onb/">Expert pre stavebné úrady</a>. Podrobnosti sú na stránke <a href="kariera.html">Kariéra</a>.</p>
+    <p lang="en">I worked in the Slovak Parliament as an assistant to MPs Vladimíra Marcinková and Tomáš Lehotský, at a ministry, in a law firm and in ombudsman institutions. As a legal analyst I worked with the Urban Strategies and Analyses Unit of the City of Bratislava, a cooperation that continues. In practice I deal mostly with spatial planning, building, financial and local government law, which I also write about for the professional journal <a href="https://expertprestavebneurady.dashofer.sk/onb/">Expert pre stavebné úrady</a>. Details are on the page <a href="kariera.html">Career</a>.</p>
   </section>
 
-  <!-- ===== Blog ===== -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <h2><span lang="sk">Z blogu</span><span lang="en">From the blog</span></h2>
-          <p><span lang="sk">Komentáre a eseje, ktoré píšem pre Denník N.</span><span lang="en">Commentary and essays I write for Denník N (in Slovak).</span></p>
-        </div>
-        <a class="more" href="https://dennikn.sk/autor/marian-runanin/" rel="noopener"><span lang="sk">Všetky články</span><span lang="en">All posts</span> →</a>
-      </div>
-      <ul class="rows">
-        <li>
-          <time class="when" datetime="2026-10-15">15. 10. 2026</time>
-          <div><h3><a href="https://dennikn.sk/blog/5625166/vsetci-ukrajinci-su-banderovci/" rel="noopener">„Všetci Ukrajinci sú banderovci“</a></h3></div>
-        </li>
-        <li>
-          <time class="when" datetime="2026-09-05">5. 9. 2026</time>
-          <div><h3><a href="https://dennikn.sk/blog/5543897/rusini-a-banderovci-cukalovce-nova-sedlica-a-snina/" rel="noopener">Rusíni a banderovci: Čukalovce, Nová Sedlica a Snina</a></h3></div>
-        </li>
-        <li>
-          <time class="when" datetime="2026-09-04">4. 9. 2026</time>
-          <div><h3><a href="https://dennikn.sk/blog/5541442/kolbasov-1945-ked-sa-domnienka-zacne-citovat-ako-dokaz/" rel="noopener">Kolbasov 1945: keď sa domnienka začne citovať ako dôkaz</a></h3></div>
-        </li>
-        <li>
-          <time class="when" datetime="2025-11-26">26. 11. 2025</time>
-          <div><h3><a href="https://dennikn.sk/blog/4991789/pyrrhovo-vitazstvo-ludskych-prav-ked-sudny-dvor-eu-prepisuje-kompetencie/" rel="noopener">Pyrrhovo víťazstvo ľudských práv? Keď Súdny dvor EÚ prepisuje kompetencie</a></h3></div>
-        </li>
-      </ul>
-    </div>
+  <section id="blog">
+    <h2><span lang="sk">Blog</span><span lang="en">Blog</span></h2>
+    <p lang="sk">Komentáre a&nbsp;eseje píšem pre <a href="https://dennikn.sk/autor/marian-runanin/">Denník N</a>.</p>
+    <p lang="en">I write commentary and essays for <a href="https://dennikn.sk/autor/marian-runanin/">Denník N</a> (in Slovak).</p>
+    <ul class="rows">
+      <li class="row"><div class="m"><time datetime="2026-10-15">15.&nbsp;10.&nbsp;2026</time></div><div><a href="https://dennikn.sk/blog/5625166/vsetci-ukrajinci-su-banderovci/">„Všetci Ukrajinci sú banderovci“</a></div></li>
+      <li class="row"><div class="m"><time datetime="2026-09-05">5.&nbsp;9.&nbsp;2026</time></div><div><a href="https://dennikn.sk/blog/5543897/rusini-a-banderovci-cukalovce-nova-sedlica-a-snina/">Rusíni a&nbsp;banderovci: Čukalovce, Nová Sedlica a&nbsp;Snina</a></div></li>
+      <li class="row"><div class="m"><time datetime="2026-09-04">4.&nbsp;9.&nbsp;2026</time></div><div><a href="https://dennikn.sk/blog/5541442/kolbasov-1945-ked-sa-domnienka-zacne-citovat-ako-dokaz/">Kolbasov 1945: keď sa domnienka začne citovať ako dôkaz</a></div></li>
+      <li class="row"><div class="m"><time datetime="2026-08-21">21.&nbsp;8.&nbsp;2026</time></div><div><a href="https://dennikn.sk/blog/5517518/o-karpatskom-narode-a-o-uzavreti-jednej-doteraz-nevyriesenej-otazky-2/">O&nbsp;karpatskom národe a&nbsp;o&nbsp;uzavretí jednej doteraz nevyriešenej otázky</a></div></li>
+    </ul>
   </section>
 
-  <!-- ===== Zmienky v médiách ===== -->
-  <section class="section" id="media">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <h2><span lang="sk">Zmienky v médiách</span><span lang="en">In the media</span></h2>
-          <p><span lang="sk">Rozhovory, citácie a vystúpenia na podujatiach.</span><span lang="en">Interviews, quotes and public talks.</span></p>
-        </div>
-      </div>
-      <ul class="rows">
-        <li>
-          <time class="when" datetime="2025-07-23">23. 7. 2025</time>
-          <div>
-            <h3><a href="https://spravy.stvr.sk/2025/07/protimonopolny-urad-preveruje-trh-s-klimatizaciami-na-slovensku-zakaznici-mozu-byt-poskodeni/" rel="noopener">Protimonopolný úrad preveruje trh s klimatizáciami na Slovensku. Zákazníci môžu byť poškodení</a></h3>
-            <p class="where"><span lang="sk">Správy STVR · citovaný ako právnik k náhrade škody spôsobenej kartelom</span><span lang="en">STVR News (Slovak public broadcaster) · quoted as a lawyer on compensation for cartel damages</span></p>
-          </div>
-        </li>
-        <li>
-          <time class="when" datetime="2025-05-21">21. 5. 2025</time>
-          <div>
-            <h3><a href="https://www.strategeo.cz/budoucnost-svobody-slova-diskuze-ktera-otevrela-dulezita-temata" rel="noopener">Budoucnost svobody slova: Diskuze, která otevřela důležitá témata</a></h3>
-            <p class="where"><span lang="sk">Strategeo Institute · panelista konferencie Budoucnost svobody slova (PressCentrum ČTK, Praha), panel o regulácii platforiem a DSA</span><span lang="en">Strategeo Institute · panellist at the Future of Free Speech conference (ČTK PressCentre, Prague), panel on platform regulation and the DSA</span></p>
-          </div>
-        </li>
-      </ul>
-    </div>
+  <section id="media">
+    <h2><span lang="sk">Zmienky v&nbsp;médiách</span><span lang="en">In the media</span></h2>
+    <ul class="rows">
+      <li class="row"><div class="m"><time datetime="2025-07-23">23.&nbsp;7.&nbsp;2025</time></div><div><a href="https://spravy.stvr.sk/2025/07/protimonopolny-urad-preveruje-trh-s-klimatizaciami-na-slovensku-zakaznici-mozu-byt-poskodeni/">Protimonopolný úrad preveruje trh s&nbsp;klimatizáciami na Slovensku. Zákazníci môžu byť poškodení</a><br><span lang="sk">Správy STVR, citovaný ako právnik k&nbsp;náhrade škody spôsobenej kartelom.</span><span lang="en">STVR News (Slovak public broadcaster), quoted as a lawyer on compensation for cartel damages.</span></div></li>
+      <li class="row"><div class="m"><time datetime="2025-05-21">21.&nbsp;5.&nbsp;2025</time></div><div><a href="https://www.strategeo.cz/budoucnost-svobody-slova-diskuze-ktera-otevrela-dulezita-temata">Budoucnost svobody slova: Diskuze, která otevřela důležitá témata</a><br><span lang="sk">Strategeo Institute, panelista konferencie Budoucnost svobody slova v&nbsp;pražskom PressCentre ČTK, panel o&nbsp;regulácii platforiem a&nbsp;DSA.</span><span lang="en">Strategeo Institute, panellist at the Future of Free Speech conference at the ČTK PressCentre in Prague, panel on platform regulation and the DSA.</span></div></li>
+    </ul>
   </section>
 
-  <!-- ===== Pre študentov ===== -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <h2><span lang="sk">Pre študentov a študentky</span><span lang="en">For students</span></h2>
-          <p><span lang="sk">Konzultácie, výučba, témy záverečných prác a odpovede na časté otázky na jednom mieste.</span><span lang="en">Office hours, teaching, thesis topics and answers to common questions in one place.</span></p>
-        </div>
-      </div>
-      <div class="grid grid-2">
-        <a class="card" href="studenti.html#oznamy">
-          <p class="kicker"><span lang="sk">Oznamy</span><span lang="en">Announcements</span></p>
-          <h3><span lang="sk">Oznamy a moje skupiny</span><span lang="en">Announcements &amp; my groups</span></h3>
-          <p><span lang="sk">Aktuálne oznamy, dochádzka a body tímov pre skupiny Po 7:45, Po 10:00 a St 15:15.</span><span lang="en">Current announcements, attendance and team points for the Mon 7:45, Mon 10:00 and Wed 15:15 groups.</span></p>
-          <span class="go">→</span>
-        </a>
-        <a class="card" href="studenti.html#konzultacie">
-          <p class="kicker"><span lang="sk">Konzultácie</span><span lang="en">Consultations</span></p>
-          <h3><span lang="sk">Kedy a kde ma nájdete</span><span lang="en">When and where to find me</span></h3>
-          <p><span lang="sk">Kancelária č. 613 NB a ako si dohodnúť konzultáciu.</span><span lang="en">Room 613 NB and how to book a consultation.</span></p>
-          <span class="go">→</span>
-        </a>
-        <a class="card" href="studenti.html#vyucba">
-          <p class="kicker"><span lang="sk">Výučba</span><span lang="en">Teaching</span></p>
-          <h3><span lang="sk">Predmety a informačné listy</span><span lang="en">Courses and course sheets</span></h3>
-          <p><span lang="sk">Teória práva I., Argumentácia v práve a interpretácia práva, Základy teórie práva a ústavného práva.</span><span lang="en">Legal Theory I, Legal Argumentation and Interpretation, Foundations of Legal Theory and Constitutional Law.</span></p>
-          <span class="go">→</span>
-        </a>
-        <a class="card" href="studenti.html#zaverecne-prace">
-          <p class="kicker"><span lang="sk">Záverečné práce</span><span lang="en">Theses</span></p>
-          <h3><span lang="sk">Témy a ako začať</span><span lang="en">Topics and how to start</span></h3>
-          <p><span lang="sk">Sloboda prejavu, teória a filozofia práva – aj vlastné návrhy.</span><span lang="en">Free speech, legal theory and philosophy – your own ideas welcome.</span></p>
-          <span class="go">→</span>
-        </a>
-      </div>
-    </div>
+  <section id="kontakt">
+    <h2><span lang="sk">Kontakt</span><span lang="en">Contact</span></h2>
+    <ul class="rows">
+      <li class="row"><div class="m"><span lang="sk">Fakultný e-mail</span><span lang="en">University e-mail</span></div><div><a href="mailto:marian.runanin@flaw.uniba.sk">marian.runanin@flaw.uniba.sk</a></div></li>
+      <li class="row"><div class="m"><span lang="sk">Osobný e-mail</span><span lang="en">Personal e-mail</span></div><div><a href="mailto:marian.runanin@gmail.com">marian.runanin@gmail.com</a></div></li>
+      <li class="row"><div class="m"><span lang="sk">Adresa</span><span lang="en">Address</span></div><div><span lang="sk">Právnická fakulta UK, Katedra teórie práva a&nbsp;filozofie práva<br>Šafárikovo námestie 6, 810&nbsp;00 Bratislava<br>kancelária č.&nbsp;613&nbsp;NB</span><span lang="en">Comenius University Faculty of Law, Department of Legal Theory and Philosophy of Law<br>Šafárikovo námestie 6, 810&nbsp;00 Bratislava, Slovakia<br>room 613&nbsp;NB</span></div></li>
+      <li class="row"><div class="m"><span lang="sk">Inde na webe</span><span lang="en">Elsewhere</span></div><div><a href="https://www.linkedin.com/in/mari%C3%A1n-ru%C5%88anin-a3080412b/">LinkedIn</a>, <a href="https://www.researchgate.net/profile/Marian-Runanin">ResearchGate</a>, <a href="https://dennikn.sk/autor/marian-runanin/">Denník N</a></div></li>
+    </ul>
+    <p lang="sk">Odpovedám spravidla do troch pracovných dní. Sťažnosti na online platformy, prosím, podávajte cez <a href="https://www.digitalniombudsman.cz/sk/formular-sk">formulár Digitálneho ombudsmana</a>, nie e-mailom. Len tak môže konanie začať.</p>
+    <p lang="en">I usually reply within three working days. Please file complaints about online platforms via the <a href="https://www.digitalniombudsman.cz/sk/formular-sk">Digital Ombudsman form</a>, not by e-mail. That is the only way a case can be opened.</p>
   </section>
 
-  <!-- ===== Kontakt ===== -->
-  <section class="section" id="kontakt">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <h2><span lang="sk">Kontakt</span><span lang="en">Contact</span></h2>
-        </div>
-      </div>
-      <div class="grid">
-        <div class="card">
-          <p class="kicker">E-mail</p>
-          <dl class="mail-list">
-            <div><dt><span lang="sk">Fakultný</span><span lang="en">University</span></dt><dd><a href="mailto:marian.runanin@flaw.uniba.sk">marian.runanin@flaw.uniba.sk</a></dd></div>
-            <div><dt><span lang="sk">Osobný</span><span lang="en">Personal</span></dt><dd><a href="mailto:marian.runanin@gmail.com">marian.runanin@gmail.com</a></dd></div>
-          </dl>
-          <p style="margin-top:14px"><span lang="sk">Odpovedám spravidla do troch pracovných dní.</span><span lang="en">I usually reply within three working days.</span></p>
-          <div class="card-links"><a href="https://www.linkedin.com/in/mari%C3%A1n-ru%C5%88anin-a3080412b/" rel="noopener">LinkedIn</a></div>
-        </div>
-        <div class="card">
-          <p class="kicker"><span lang="sk">Pracovisko</span><span lang="en">Office</span></p>
-          <p class="big"><span lang="sk">Právnická fakulta UK</span><span lang="en">Faculty of Law, Comenius University</span></p>
-          <p>
-            <span lang="sk">Katedra teórie práva a filozofie práva</span><span lang="en">Dept. of Legal Theory and Philosophy of Law</span><br>
-            <span lang="sk">Šafárikovo námestie 6, 810&nbsp;00 Bratislava</span><span lang="en">Šafárikovo námestie 6, 810&nbsp;00 Bratislava, Slovakia</span><br>
-            <span lang="sk">Kancelária č. 613 NB</span><span lang="en">Room 613 NB</span>
-          </p>
-        </div>
-        <div class="card">
-          <p class="kicker"><span lang="sk">Spor s platformou?</span><span lang="en">Dispute with a platform?</span></p>
-          <p class="big"><span lang="sk">Digitálny ombudsman</span><span lang="en">Digital Ombudsman</span></p>
-          <p><span lang="sk">Sťažnosti, prosím, podávajte cez</span><span lang="en">Please file complaints via the</span> <a href="https://www.digitalniombudsman.cz/sk/formular-sk" rel="noopener"><span lang="sk">oficiálny formulár</span><span lang="en">official form</span></a><span lang="sk">, nie e-mailom – len tak môže konanie začať.</span><span lang="en">, not by e-mail – that is the only way a case can be opened.</span></p>
-        </div>
-      </div>
-    </div>
-  </section>
 
+  <footer>
+    <p>© <span data-year>2026</span> Marián Ruňanin<span data-modified hidden><span lang="sk">. Naposledy upravené </span><span lang="en">. Last updated </span><time></time></span></p>
+  </footer>
 </main>
-
-<footer class="site-footer">
-  <div class="container footer-inner">
-    <p>© <span data-year>2026</span> Marián Ruňanin</p>
-    <div class="footer-links">
-      <a href="mailto:marian.runanin@flaw.uniba.sk">E-mail</a>
-      <a href="https://www.linkedin.com/in/mari%C3%A1n-ru%C5%88anin-a3080412b/" rel="noopener">LinkedIn</a>
-      <a href="https://www.researchgate.net/profile/Marian-Runanin" rel="noopener">ResearchGate</a>
-      <a href="https://dennikn.sk/autor/marian-runanin/" rel="noopener">Blog</a>
-      <a href="https://www.digitalniombudsman.cz/sk/domov" rel="noopener"><span lang="sk">Digitálny ombudsman</span><span lang="en">Digital Ombudsman</span></a>
-    </div>
-  </div>
-</footer>
 </body>
 </html>

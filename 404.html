@@ -5,24 +5,47 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Stránka sa nenašla – Marián Ruňanin</title>
   <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#97357c">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
-  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=open-sans:400,400i,600,700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=open-sans:300,400,400i,600,700&amp;display=swap">
   <link rel="stylesheet" href="/assets/style.css">
   <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');if(l==='sk'||l==='en'){document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l}}catch(e){}</script>
   <script src="/assets/main.js" defer></script>
 </head>
-<body>
-<main class="page-head">
-  <div class="container">
-    <p class="eyebrow">404</p>
-    <h1><span lang="sk">Táto stránka neexistuje</span><span lang="en">This page does not exist</span></h1>
-    <p class="lead"><span lang="sk">Odkaz je možno zastaraný alebo obsahuje preklep.</span><span lang="en">The link may be outdated or contain a typo.</span></p>
-    <div class="actions">
-      <a class="btn btn-primary" href="/"><span lang="sk">Na úvodnú stránku</span><span lang="en">Go to the homepage</span></a>
-      <a class="btn" href="/studenti.html"><span lang="sk">Pre študentov</span><span lang="en">For students</span></a>
-    </div>
+<body class="p-404">
+<a class="skip" href="#obsah"><span lang="sk">Preskočiť na obsah</span><span lang="en">Skip to content</span></a>
+
+<header class="side">
+  <div class="who">
+    <p class="name"><a href="/">Marián Ruňanin</a></p>
+    <p class="post"><span lang="sk">Katedra teórie práva a&nbsp;filozofie práva<br>Právnická fakulta UK v&nbsp;Bratislave</span><span lang="en">Department of Legal Theory and Philosophy of Law<br>Comenius University Faculty of Law</span></p>
   </div>
+  <nav aria-label="Hlavná navigácia" data-label-sk="Hlavná navigácia" data-label-en="Main navigation">
+      <ul class="nav">
+        <li><a href="/"><span lang="sk">Úvod</span><span lang="en">Home</span></a></li>
+        <li><a href="/studenti.html"><span lang="sk">Pre študentov</span><span lang="en">For students</span></a></li>
+        <li><a href="/publikacie.html"><span lang="sk">Publikácie</span><span lang="en">Publications</span></a></li>
+        <li><a href="/kariera.html"><span lang="sk">Kariéra</span><span lang="en">Career</span></a></li>
+        <li><a href="/#digitalny-ombudsman"><span lang="sk">Digitálny ombudsman</span><span lang="en">Digital Ombudsman</span></a></li>
+        <li><a href="/#kontakt"><span lang="sk">Kontakt</span><span lang="en">Contact</span></a></li>
+      </ul>
+  </nav>
+  <p class="lang"><button type="button" data-set-lang="sk" aria-pressed="true">Slovensky</button> <button type="button" data-set-lang="en" aria-pressed="false">English</button></p>
+  <div class="photo"><img src="/assets/portret-siroky.jpg" width="1400" height="922" alt="Marián Ruňanin"></div>
+</header>
+
+<main id="obsah">
+  <h1 class="title"><span lang="sk">Táto stránka neexistuje</span><span lang="en">This page does not exist</span></h1>
+  <p class="intro" lang="sk">Odkaz je možno zastaraný alebo obsahuje preklep.</p>
+  <p class="intro" lang="en">The link may be outdated or contain a typo.</p>
+
+  <p lang="sk">Skúste <a href="/">úvodnú stránku</a>, časť <a href="/studenti.html">Pre študentov</a> alebo <a href="/publikacie.html">Publikácie</a>.</p>
+  <p lang="en">Try the <a href="/">homepage</a>, the page <a href="/studenti.html">For students</a> or <a href="/publikacie.html">Publications</a>.</p>
+
+  <footer>
+    <p>© <span data-year>2026</span> Marián Ruňanin<span data-modified hidden><span lang="sk">. Naposledy upravené </span><span lang="en">. Last updated </span><time></time></span></p>
+  </footer>
 </main>
 </body>
 </html>
