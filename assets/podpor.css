@@ -17,8 +17,13 @@
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--noc); color: var(--text); font: 400 17px/1.6 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
 
-html[data-lang="sk"] body [lang="en"],
-html[data-lang="en"] body [lang="sk"],
+/* Zobrazí sa len zvolený jazyk; .lat = SK a EN, .cyr = UK a RUE, .vzdy = nikdy neskrývať */
+html[data-lang="sk"] body [lang]:not([lang="sk"], .vzdy),
+html[data-lang="en"] body [lang]:not([lang="en"], .vzdy),
+html[data-lang="uk"] body [lang]:not([lang="uk"], .vzdy),
+html[data-lang="rue"] body [lang]:not([lang="rue"], .vzdy),
+html:is([data-lang="uk"], [data-lang="rue"]) .lat,
+html:is([data-lang="sk"], [data-lang="en"]) .cyr,
 [hidden] { display: none !important; }
 
 p, h1, h2, ul { margin: 0; padding: 0; }
@@ -38,7 +43,8 @@ header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px; p
 .podpis { margin-right: auto; font-size: 23px; font-weight: 500; line-height: 1.2; }
 .spat a { text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .spat a:hover { color: var(--zlta); }
-.jazyk button { padding: 0 2px; border: 0; background: none; font: inherit; cursor: pointer; }
+.jazyk { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.jazyk button { padding: 0; border: 0; background: none; font: inherit; cursor: pointer; }
 .jazyk button[aria-pressed="true"] { color: var(--zlta); cursor: default; }
 .jazyk button:hover { color: var(--zlta); }
 
@@ -118,12 +124,19 @@ h2 { font-size: 26px; font-weight: 500; line-height: 1.2; }
 
 footer { padding: 18px var(--okraj) 28px; border-top: 1px solid var(--linka); }
 
+/* Písmo Tektur kreslí malé „д“ ako „g“, preto sú nadpisy v azbuke veľkými písmenami */
+html:is([data-lang="uk"], [data-lang="rue"]) :is(h1, h2, .meno, .zaver) { text-transform: uppercase; }
+html:is([data-lang="uk"], [data-lang="rue"]) h1 { font-size: clamp(38px, 8.2vw, 122px); }
+html:is([data-lang="uk"], [data-lang="rue"]) h2 { font-size: 22px; }
+html:is([data-lang="uk"], [data-lang="rue"]) .meno { font-size: 22px; }
+
 /* ---------- Mobil ---------- */
 
 @media (max-width: 700px) {
   header { gap: 4px 20px; padding-top: 20px; }
   .podpis { width: 100%; }
-  .spat { margin-right: auto; }
+  .spat, .jazyk { width: 100%; }
+  .spat { order: 3; }
   .uvod p { font-size: 18px; }
   section { padding-top: 48px; }
   .ciele { margin: 0 calc(-1 * var(--okraj)); }

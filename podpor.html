@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="sk" data-lang="sk" data-title-sk="Podpor dobrú vec – Маріан Рунянин" data-title-en="Support a good cause – Маріан Рунянин">
+<html lang="sk" data-lang="sk" data-title-sk="Podpor dobrú vec – Маріан Рунянин" data-title-en="Support a good cause – Маріан Рунянин" data-title-uk="Підтримай добру справу – Маріан Рунянин" data-title-rue="Підпор добру справу – Маріан Рунянин">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,121 +10,139 @@
   <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
   <link rel="stylesheet" href="https://fonts.bunny.net/css?family=tektur:500,700|ibm-plex-mono:400|ibm-plex-sans:400,600&amp;display=swap">
   <link rel="stylesheet" href="assets/podpor.css">
-  <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');if(l==='sk'||l==='en'){document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l}}catch(e){}</script>
+  <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');if(['sk','en','uk','rue'].indexOf(l)>-1){document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l}}catch(e){}</script>
   <script src="assets/main.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#obsah"><span lang="sk">Preskočiť na obsah</span><span lang="en">Skip to content</span></a>
+<a class="skip" href="#obsah"><span lang="sk">Preskočiť na obsah</span><span lang="en">Skip to content</span><span lang="uk">Перейти до вмісту</span><span lang="rue">Перескочіти на обсяг</span></a>
 
 <header>
-  <p class="podpis" lang="uk">Маріан Рунянин</p>
-  <p class="spat"><a href="./"><span lang="sk">Späť na úvod</span><span lang="en">Back to homepage</span></a></p>
-  <p class="jazyk"><button type="button" data-set-lang="sk" aria-pressed="true" aria-label="Slovensky">SK</button> <button type="button" data-set-lang="en" aria-pressed="false" aria-label="English">EN</button></p>
+  <p class="podpis vzdy" lang="uk">Маріан Рунянин</p>
+  <p class="spat"><a href="./"><span lang="sk">Späť na úvod</span><span lang="en">Back to homepage</span><span lang="uk">На головну</span><span lang="rue">Назад на головну сторінку</span></a></p>
+  <p class="jazyk">
+    <button type="button" data-set-lang="sk" aria-pressed="true">Slovensky</button>
+    <button type="button" data-set-lang="en" aria-pressed="false">English</button>
+    <button type="button" data-set-lang="uk" aria-pressed="false">Українська</button>
+    <button type="button" data-set-lang="rue" aria-pressed="false">Русиньскы</button>
+  </p>
 </header>
 
 <main id="obsah">
   <div class="uvod">
-    <h1><span lang="sk">Podpor dobrú vec</span><span lang="en">Support a&nbsp;good cause</span></h1>
+    <h1><span lang="sk">Podpor dobrú vec</span><span lang="en">Support a&nbsp;good cause</span><span lang="uk">Підтримай добру справу</span><span lang="rue">Підпор добру справу</span></h1>
     <p lang="sk">Toto podporujem. Ak môžete, pridajte sa. Odkazy vedú na oficiálne stránky organizácií.</p>
     <p lang="en">This is what I&nbsp;support. If you can, join in. The links lead to the organisations’ official websites.</p>
+    <p lang="uk">Я&nbsp;це підтримую. Якщо можете, долучайтеся. Посилання ведуть на офіційні сторінки організацій.</p>
+    <p lang="rue">Тото підпорую. Кідь можете, придайте ся. Одказы ведуть на офіціалны сторінкы орґанізацій.</p>
   </div>
 
   <section id="azov">
     <div class="hlava">
-      <h2><span lang="sk">Azov</span><span lang="en">Azov</span></h2>
-      <p class="znaky"><img src="assets/loga/znak-azov.svg" width="134" height="252" alt="Znak brigády Azov" data-label-sk="Znak brigády Azov" data-label-en="Azov Brigade insignia"><img src="assets/loga/znak-zbor-azov.svg" width="40" height="74" alt="Znak 1. zboru Azov" data-label-sk="Znak 1. zboru Azov" data-label-en="First Corps Azov insignia"></p>
+      <h2><span lang="sk">Azov</span><span lang="en">Azov</span><span lang="uk">Азов</span><span lang="rue">Азов</span></h2>
+      <p class="znaky"><img src="assets/loga/znak-azov.svg" width="134" height="252" alt="Znak brigády Azov" data-label-sk="Znak brigády Azov" data-label-en="Azov Brigade insignia" data-label-uk="Емблема бригади «Азов»" data-label-rue="Знак бріґады Азов"><img src="assets/loga/znak-zbor-azov.svg" width="40" height="74" alt="Znak 1. zboru Azov" data-label-sk="Znak 1. zboru Azov" data-label-en="First Corps Azov insignia" data-label-uk="Емблема 1-го корпусу «Азов»" data-label-rue="Знак 1. корпусу Азов"></p>
     </div>
     <ul class="ciele">
       <li>
         <span class="logo l-azov-one" aria-hidden="true"></span>
-        <p class="druh"><span lang="sk">Brigáda</span><span lang="en">Brigade</span></p>
-        <p class="meno"><a href="https://azov.one/donation" lang="sk">AZOV.ONE</a><a href="https://azov.one/en/donation" lang="en">AZOV.ONE</a></p>
-        <p class="popis"><span lang="sk">Oficiálna zbierka 12.&nbsp;brigády špeciálneho určenia Azov, ktorá vyrástla z&nbsp;práporu Azov. Drony, technika, výstroj a&nbsp;zdravotnícky materiál. Prispieť sa dá kartou aj prevodom v&nbsp;eurách.</span><span lang="en">The official fundraiser of the 12th Special Forces Brigade Azov, which grew out of the Azov Battalion. Drones, equipment, gear and medical supplies. You can give by card or by bank transfer in euros.</span></p>
+        <p class="druh"><span lang="sk">Brigáda</span><span lang="en">Brigade</span><span lang="uk">Бригада</span><span lang="rue">Бріґада</span></p>
+        <p class="meno"><a href="https://azov.one/donation" lang="sk">AZOV.ONE</a><a href="https://azov.one/en/donation" lang="en">AZOV.ONE</a><a href="https://azov.one/donation" lang="uk">АЗОВ.ONE</a><a href="https://azov.one/donation" lang="rue">АЗОВ.ONE</a></p>
+        <p class="popis"><span lang="sk">Oficiálna zbierka 12.&nbsp;brigády špeciálneho určenia Azov, ktorá vyrástla z&nbsp;práporu Azov. Drony, technika, výstroj a&nbsp;zdravotnícky materiál. Prispieť sa dá kartou aj prevodom v&nbsp;eurách.</span><span lang="en">The official fundraiser of the 12th Special Forces Brigade Azov, which grew out of the Azov Battalion. Drones, equipment, gear and medical supplies. You can give by card or by bank transfer in euros.</span><span lang="uk">Офіційний збір 12-ї бригади спеціального призначення «Азов», яка виросла з&nbsp;батальйону «Азов». Дрони, техніка, спорядження й медичні засоби. Підтримати можна карткою або переказом у&nbsp;євро.</span><span lang="rue">Офіціална збірка 12. бріґады шпеціалного призначіня Азов, котра выросла з&nbsp;баталіону Азов. Дроны, техніка, выстрій і&nbsp;здравотницькый матеріал. Приспіти мож картков або переводом в&nbsp;еврах.</span></p>
       </li>
       <li>
         <span class="logo l-azov-suprovid" aria-hidden="true"></span>
-        <p class="druh"><span lang="sk">Ranení a&nbsp;veteráni</span><span lang="en">Wounded and veterans</span></p>
-        <p class="meno"><a href="https://www.azov.care/donation" lang="sk">Azov Suprovid</a><a href="https://www.azov.care/en/donation" lang="en">Azov.Care</a></p>
-        <p class="popis"><span lang="sk">Sprevádza vojakov brigády po zranení a&nbsp;po návrate zo zajatia: liečba, rehabilitácia, psychologická pomoc. Veteránom pomáha vrátiť sa do civilného života a&nbsp;do práce.</span><span lang="en">Supports the brigade’s soldiers after injury and after captivity: treatment, rehabilitation, psychological help. It helps veterans return to civilian life and work.</span></p>
+        <p class="druh"><span lang="sk">Ranení a&nbsp;veteráni</span><span lang="en">Wounded and veterans</span><span lang="uk">Поранені та ветерани</span><span lang="rue">Ранены і&nbsp;ветераны</span></p>
+        <p class="meno"><a href="https://www.azov.care/donation" lang="sk">Azov Suprovid</a><a href="https://www.azov.care/en/donation" lang="en">Azov.Care</a><a href="https://www.azov.care/donation" lang="uk">Азов Супровід</a><a href="https://www.azov.care/donation" lang="rue">Азов Супровід</a></p>
+        <p class="popis"><span lang="sk">Sprevádza vojakov brigády po zranení a&nbsp;po návrate zo zajatia: liečba, rehabilitácia, psychologická pomoc. Veteránom pomáha vrátiť sa do civilného života a&nbsp;do práce.</span><span lang="en">Supports the brigade’s soldiers after injury and after captivity: treatment, rehabilitation, psychological help. It helps veterans return to civilian life and work.</span><span lang="uk">Супроводжує бійців бригади після поранення та після повернення з&nbsp;полону: лікування, реабілітація, психологічна допомога. Ветеранам допомагає повернутися до цивільного життя та до роботи.</span><span lang="rue">Помагать воякам бріґады по зранїню і&nbsp;по навернутю зо заятя: лїчіня, регабілітація, псіхолоґічна поміч. Ветеранам помагать вернути ся до цівілного жывота і&nbsp;до роботы.</span></p>
       </li>
       <li>
         <span class="logo l-azov-prostir" aria-hidden="true"></span>
-        <p class="druh"><span lang="sk">Zbor</span><span lang="en">Corps</span></p>
-        <p class="meno"><a href="https://azovprostir.org/#payments" lang="sk">Azov Prostir</a><a href="https://azovprostir.org/en/#payments" lang="en">Azov Prostir</a></p>
-        <p class="popis"><span lang="sk">Organizácia 1.&nbsp;zboru Národnej gardy Ukrajiny Azov. Zbiera pre všetky jeho brigády a&nbsp;pomáha rodinám vojakov.</span><span lang="en">The official NGO of the First Corps Azov of the National Guard of Ukraine. It raises funds for all of its brigades and helps soldiers’ families.</span></p>
+        <p class="druh"><span lang="sk">Zbor</span><span lang="en">Corps</span><span lang="uk">Корпус</span><span lang="rue">Корпус</span></p>
+        <p class="meno"><a href="https://azovprostir.org/#payments" lang="sk">Azov Prostir</a><a href="https://azovprostir.org/en/#payments" lang="en">Azov Prostir</a><a href="https://azovprostir.org/#payments" lang="uk">Азов Простір</a><a href="https://azovprostir.org/#payments" lang="rue">Азов Простір</a></p>
+        <p class="popis"><span lang="sk">Organizácia 1.&nbsp;zboru Národnej gardy Ukrajiny Azov. Zbiera pre všetky jeho brigády a&nbsp;pomáha rodinám vojakov.</span><span lang="en">The official NGO of the First Corps Azov of the National Guard of Ukraine. It raises funds for all of its brigades and helps soldiers’ families.</span><span lang="uk">Організація 1-го корпусу Національної гвардії України «Азов». Збирає кошти для всіх його бригад і&nbsp;допомагає родинам військових.</span><span lang="rue">Орґанізація 1. корпусу Націоналной ґарды Україны Азов. Зберать про вшыткы його бріґады і&nbsp;помагать родинам вояків.</span></p>
       </li>
     </ul>
   </section>
 
   <section id="treti-zbor">
     <div class="hlava">
-      <h2><span lang="sk">Tretí armádny zbor</span><span lang="en">Third Army Corps</span></h2>
-      <p class="znaky"><img src="assets/loga/znak-treti-zbor.svg" width="26" height="43" alt="Znak Tretieho armádneho zboru" data-label-sk="Znak Tretieho armádneho zboru" data-label-en="Third Army Corps insignia"></p>
+      <h2><span lang="sk">Tretí armádny zbor</span><span lang="en">Third Army Corps</span><span lang="uk">Третій армійський корпус</span><span lang="rue">Третїй армадный корпус</span></h2>
+      <p class="znaky"><img src="assets/loga/znak-treti-zbor.svg" width="26" height="43" alt="Znak Tretieho armádneho zboru" data-label-sk="Znak Tretieho armádneho zboru" data-label-en="Third Army Corps insignia" data-label-uk="Емблема Третього армійського корпусу" data-label-rue="Знак Третёго армадного корпусу"></p>
     </div>
     <ul class="ciele">
       <li>
         <span class="logo l-stabny-fond" aria-hidden="true"></span>
-        <p class="druh"><span lang="sk">Zbor</span><span lang="en">Corps</span></p>
-        <p class="meno"><a href="https://ab3.support/donate/" lang="sk">Štábny fond Trojky</a><a href="https://ab3.support/en/donate/" lang="en">AB3 Support</a></p>
-        <p class="popis"><span lang="sk">Fond Tretieho armádneho zboru, ktorému velí Andrij Bileckyj. Kupuje drony, pozemné roboty, prostriedky elektronického boja a&nbsp;autá.</span><span lang="en">The fund of the Third Army Corps, commanded by Andriy Biletsky. It buys drones, ground robots, electronic warfare equipment and vehicles.</span></p>
+        <p class="druh"><span lang="sk">Zbor</span><span lang="en">Corps</span><span lang="uk">Корпус</span><span lang="rue">Корпус</span></p>
+        <p class="meno"><a href="https://ab3.support/donate/" lang="sk">Štábny fond Trojky</a><a href="https://ab3.support/en/donate/" lang="en">AB3 Support</a><a href="https://ab3.support/donate/" lang="uk">Штабний фонд Трійки</a><a href="https://ab3.support/donate/" lang="rue">Штабный фонд Трійкы</a></p>
+        <p class="popis"><span lang="sk">Fond Tretieho armádneho zboru, ktorému velí Andrij Bileckyj. Kupuje drony, pozemné roboty, prostriedky elektronického boja a&nbsp;autá.</span><span lang="en">The fund of the Third Army Corps, commanded by Andriy Biletsky. It buys drones, ground robots, electronic warfare equipment and vehicles.</span><span lang="uk">Фонд Третього армійського корпусу, яким командує Андрій Білецький. Закуповує дрони, наземні роботизовані комплекси, засоби радіоелектронної боротьби та автомобілі.</span><span lang="rue">Фонд Третёго армадного корпусу, котрому велить Андрій Білецькый. Купує дроны, наземны роботы, средства електронічного боя і&nbsp;авта.</span></p>
       </li>
       <li>
         <span class="logo l-anjeli" aria-hidden="true"></span>
-        <p class="druh"><span lang="sk">Ranení a&nbsp;veteráni</span><span lang="en">Wounded and veterans</span></p>
-        <p class="meno"><a href="https://angels.ab3.army/support/"><span lang="sk">Anjeli Trojky</span><span lang="en">Angels of the Third Corps</span></a></p>
-        <p class="popis"><span lang="sk">Predtým Anjeli Azova. Od roku 2014 sa starajú o&nbsp;ranených, veteránov, rodiny padlých, nezvestných a&nbsp;zajatých.</span><span lang="en">Formerly Azov Angels. Since 2014 they have cared for the wounded, for veterans and for the families of the fallen, missing and captured.</span></p>
+        <p class="druh"><span lang="sk">Ranení a&nbsp;veteráni</span><span lang="en">Wounded and veterans</span><span lang="uk">Поранені та ветерани</span><span lang="rue">Ранены і&nbsp;ветераны</span></p>
+        <p class="meno"><a href="https://angels.ab3.army/support/"><span lang="sk">Anjeli Trojky</span><span lang="en">Angels of the Third Corps</span><span lang="uk">Янголи Трійки</span><span lang="rue">Анґелы Трійкы</span></a></p>
+        <p class="popis"><span lang="sk">Predtým Anjeli Azova. Od roku 2014 sa starajú o&nbsp;ranených, veteránov, rodiny padlých, nezvestných a&nbsp;zajatých.</span><span lang="en">Formerly Azov Angels. Since 2014 they have cared for the wounded, for veterans and for the families of the fallen, missing and captured.</span><span lang="uk">Колишні «Янголи Азову». З&nbsp;2014 року опікуються пораненими, ветеранами та родинами полеглих, зниклих безвісти й полонених.</span><span lang="rue">Перед тым Анґелы Азова. Од року 2014 ся старають о&nbsp;раненых, ветеранів, родины погынутых, незвістных і&nbsp;заятых.</span></p>
       </li>
       <li>
         <span class="logo l-humanitarian" aria-hidden="true"></span>
-        <p class="druh"><span lang="sk">Civilisti</span><span lang="en">Civilians</span></p>
-        <p class="meno"><a href="https://ab3humanitarian.org/" lang="sk">AB3.Humanitarian</a><a href="https://ab3humanitarian.org/en/" lang="en">AB3.Humanitarian</a></p>
-        <p class="popis"><span lang="sk">Evakuácia civilistov z&nbsp;miest pri fronte, kam sa záchranári ani dobrovoľníci nedostanú.</span><span lang="en">Evacuation of civilians from front-line areas that rescue services and volunteers cannot reach.</span></p>
+        <p class="druh"><span lang="sk">Civilisti</span><span lang="en">Civilians</span><span lang="uk">Цивільні</span><span lang="rue">Цівілісты</span></p>
+        <p class="meno"><a href="https://ab3humanitarian.org/" lang="sk">AB3.Humanitarian</a><a href="https://ab3humanitarian.org/en/" lang="en">AB3.Humanitarian</a><a href="https://ab3humanitarian.org/" lang="uk">AB3.Humanitarian</a><a href="https://ab3humanitarian.org/" lang="rue">AB3.Humanitarian</a></p>
+        <p class="popis"><span lang="sk">Evakuácia civilistov z&nbsp;miest pri fronte, kam sa záchranári ani dobrovoľníci nedostanú.</span><span lang="en">Evacuation of civilians from front-line areas that rescue services and volunteers cannot reach.</span><span lang="uk">Евакуація цивільних із прифронтових населених пунктів, куди не можуть дістатися ані рятувальники, ані волонтери.</span><span lang="rue">Евакуація цівілістів з&nbsp;місць при фронтї, де ся не дістануть ани ратователї, ани доброволници.</span></p>
       </li>
     </ul>
   </section>
 
   <section id="komunita">
     <div class="hlava">
-      <h2><span lang="sk">Plast a&nbsp;Rusíni-Ukrajinci na&nbsp;Slovensku</span><span lang="en">Plast and the Ruthenian-Ukrainian community in Slovakia</span></h2>
+      <h2><span lang="sk">Plast a&nbsp;Rusíni-Ukrajinci na&nbsp;Slovensku</span><span lang="en">Plast and the Ruthenian-Ukrainian community in Slovakia</span><span lang="uk">Пласт і&nbsp;русини-українці Словаччини</span><span lang="rue">Пласт і&nbsp;Русины-Українцї на Словакії</span></h2>
     </div>
     <ul class="ciele">
       <li>
         <span class="logo l-plast" aria-hidden="true"></span>
-        <p class="druh">Plast</p>
-        <p class="meno"><a href="https://plast.org.ua/donate/">Plast</a></p>
-        <p class="popis"><span lang="sk">Ukrajinskí skauti. Prispieť môžete na tábory pre deti alebo na členov Plastu, ktorí sú na fronte.</span><span lang="en">The Ukrainian scouts. You can contribute to children’s camps or support Plast members serving at the front.</span></p>
+        <p class="druh"><span class="lat">Plast</span><span class="cyr">Пласт</span></p>
+        <p class="meno"><a href="https://plast.org.ua/donate/"><span class="lat">Plast</span><span class="cyr">Пласт</span></a></p>
+        <p class="popis"><span lang="sk">Ukrajinskí skauti. Prispieť môžete na tábory pre deti alebo na členov Plastu, ktorí sú na fronte.</span><span lang="en">The Ukrainian scouts. You can contribute to children’s camps or support Plast members serving at the front.</span><span lang="uk">Українські скаути. Підтримати можна дитячі табори або пластунів, які служать на фронті.</span><span lang="rue">Україньскы скавты. Приспіти мож на таборы про дїти або на членів Пласту, котры суть на фронтї.</span></p>
       </li>
       <li>
         <span class="logo l-zrusr" aria-hidden="true"></span>
-        <p class="druh"><span lang="sk">Zväz</span><span lang="en">Union</span></p>
-        <p class="meno"><a href="https://www.rusini-ukrajinci.sk/o-nas/organizacie/zvaz-rusinov-ukrajincov-sr/"><span lang="sk">Zväz Rusínov-Ukrajincov Slovenskej republiky</span><span lang="en">Union of Ruthenians-Ukrainians of the Slovak Republic</span></a></p>
-        <p class="popis"><span lang="sk">Sídli v&nbsp;Prešove a&nbsp;organizuje kultúrne podujatia. Ak chcete pomôcť, ozvite sa priamo zväzu.</span><span lang="en">Based in Prešov, it organises cultural events. To help, please contact the union directly.</span></p>
+        <p class="druh"><span lang="sk">Zväz</span><span lang="en">Union</span><span lang="uk">Союз</span><span lang="rue">Союз</span></p>
+        <p class="meno"><a href="https://www.rusini-ukrajinci.sk/o-nas/organizacie/zvaz-rusinov-ukrajincov-sr/" lang="sk">Zväz Rusínov-Ukrajincov Slovenskej republiky</a><a href="https://www.rusini-ukrajinci.sk/o-nas/organizacie/zvaz-rusinov-ukrajincov-sr/" lang="en">Union of Ruthenians-Ukrainians of the Slovak Republic</a><a href="https://www.rusini-ukrajinci.sk/uk/%D0%BF%D1%80%D0%BE-%D0%BD%D0%B0%D1%81/%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D1%96%D0%B7%D0%B0%D1%86%D1%96%D1%97/%D1%81%D0%BE%D1%8E%D0%B7-%D1%80%D1%83%D1%81%D0%B8%D0%BD%D1%96%D0%B2-%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2-%D1%81%D1%80/" lang="uk">Союз русинів-українців Словацької Республіки</a><a href="https://www.rusini-ukrajinci.sk/uk/%D0%BF%D1%80%D0%BE-%D0%BD%D0%B0%D1%81/%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D1%96%D0%B7%D0%B0%D1%86%D1%96%D1%97/%D1%81%D0%BE%D1%8E%D0%B7-%D1%80%D1%83%D1%81%D0%B8%D0%BD%D1%96%D0%B2-%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2-%D1%81%D1%80/" lang="rue">Союз Русинів-Українцїв Словацькой републікы</a></p>
+        <p class="popis"><span lang="sk">Sídli v&nbsp;Prešove a&nbsp;organizuje kultúrne podujatia. Ak chcete pomôcť, ozvite sa priamo zväzu.</span><span lang="en">Based in Prešov, it organises cultural events. To help, please contact the union directly.</span><span lang="uk">Працює у&nbsp;Пряшеві, організовує культурні події. Якщо хочете допомогти, зверніться безпосередньо до союзу.</span><span lang="rue">Сідло має в&nbsp;Пряшові і&nbsp;орґанізує културны подїї. Кідь хочете помочі, озвіте ся прямо союзу.</span></p>
       </li>
       <li>
         <span class="logo l-muzeum" aria-hidden="true"></span>
-        <p class="druh"><span lang="sk">Múzeum</span><span lang="en">Museum</span></p>
-        <p class="meno"><a href="https://www.snm.sk/muzea-snm/muzeum-ukrajinskej-kultury/muzeum-ukrajinskej-kultury/navstivte" lang="sk">Múzeum ukrajinskej kultúry vo Svidníku</a><a href="https://www.snm.sk/en/museums/museum-of-ukrainian-culture/museum-of-ukrainian-culture/visit" lang="en">Museum of Ukrainian Culture in Svidník</a></p>
-        <p class="popis"><span lang="sk">Súčasť Slovenského národného múzea, so skanzenom a&nbsp;Galériou Dezidera Millyho. Podporíte ho aj tým, že prídete.</span><span lang="en">Part of the Slovak National Museum, with an open-air museum and the Dezider Milly Gallery. A&nbsp;visit is support too.</span></p>
+        <p class="druh"><span lang="sk">Múzeum</span><span lang="en">Museum</span><span lang="uk">Музей</span><span lang="rue">Музей</span></p>
+        <p class="meno"><a href="https://www.snm.sk/muzea-snm/muzeum-ukrajinskej-kultury/muzeum-ukrajinskej-kultury/navstivte" lang="sk">Múzeum ukrajinskej kultúry vo Svidníku</a><a href="https://www.snm.sk/en/museums/museum-of-ukrainian-culture/museum-of-ukrainian-culture/visit" lang="en">Museum of Ukrainian Culture in Svidník</a><a href="https://www.snm.sk/muzea-snm/muzeum-ukrajinskej-kultury/muzeum-ukrajinskej-kultury/navstivte" lang="uk">Музей української культури у&nbsp;Свиднику</a><a href="https://www.snm.sk/muzea-snm/muzeum-ukrajinskej-kultury/muzeum-ukrajinskej-kultury/navstivte" lang="rue">Музей україньской културы в&nbsp;Свіднику</a></p>
+        <p class="popis"><span lang="sk">Súčasť Slovenského národného múzea, so skanzenom a&nbsp;Galériou Dezidera Millyho. Podporíte ho aj tým, že prídete.</span><span lang="en">Part of the Slovak National Museum, with an open-air museum and the Dezider Milly Gallery. A&nbsp;visit is support too.</span><span lang="uk">Частина Словацького національного музею, зі скансеном і&nbsp;Галереєю Дезидерія Миллого. Підтримати його можна й тим, що приїдете.</span><span lang="rue">Часть Словацького народного музею, зо скансеном і&nbsp;Ґалеріёв Дезідерія Міллого. Підпорите го і&nbsp;тым, же прийдете.</span></p>
       </li>
     </ul>
   </section>
 
-  <!-- Text je zámerne po slovensky aj v anglickej verzii -->
   <section id="ukrajina">
     <div class="hlava">
-      <h2><span lang="sk">Ukrajina</span><span lang="en">Ukraine</span></h2>
-      <p class="tryzub"><img src="assets/loga/tryzub.svg" width="120" height="200" alt="Trojzub, štátny znak Ukrajiny" data-label-sk="Trojzub, štátny znak Ukrajiny" data-label-en="Trident, the coat of arms of Ukraine"></p>
+      <h2><span lang="sk">Ukrajina</span><span lang="en">Ukraine</span><span lang="uk">Україна</span><span lang="rue">Україна</span></h2>
+      <p class="tryzub"><img src="assets/loga/tryzub.svg" width="120" height="200" alt="Trojzub, štátny znak Ukrajiny" data-label-sk="Trojzub, štátny znak Ukrajiny" data-label-en="Trident, the coat of arms of Ukraine" data-label-uk="Тризуб, державний герб України" data-label-rue="Тризуб, державный знак Україны"></p>
     </div>
-    <div class="text">
+    <div class="text" lang="sk">
       <p>Svätá Matka hrdinov, zostúp do môjho srdca, prileť ku mne v&nbsp;búrke kaukazských vetrov, v&nbsp;šume karpatských bystrín, v&nbsp;burácaní bojov slávneho dobyvateľa, otca Chmeľa, vo víťazosláve a&nbsp;dunení diel revolúcií, v&nbsp;radostnom hlahole zvonov svätej Sofie. Nech sa v&nbsp;Tebe moja duša znovuzrodí, nech ju ožiari Tvoja sláva, lebo Ty, Presvätá, si celý môj život, lebo Ty si všetko moje šťastie. Zazvuč mi rinčaním okov, vŕzganím šibeníc za pochmúrnych rán, prines mi výkriky mučených v&nbsp;podzemných kobkách, vo väzniciach a&nbsp;vo vyhnanstve. Aby moja viera bola pevná ako žula, aby z&nbsp;odhodlania rástla moja sila, aby som smelo kráčal do boja tak, ako kráčali hrdinovia za Teba, Svätá, za Tvoju slávu, za Tvoje sväté ideály.</p>
       <p>Aby som pomstil potupu poroby, pošliapanú česť, výsmech Tvojich katov, nevinnú krv Tvojich umučených detí, vznešenú smrť hrdinov ukrajinského národa i&nbsp;tisícov ďalších, ktorých nepoznáme a&nbsp;ktorých kosti ležia roztrúsené alebo potajomky pochované. Spáľ životodarným ohňom všetku slabosť v&nbsp;mojom srdci, nech nepoznám strach a&nbsp;nech neviem, čo je váhanie. Posilni môjho ducha, zocel moju vôľu, prebývaj v&nbsp;mojom srdci, daj mi dorásť k&nbsp;žiarivým činom, nech v&nbsp;tých činoch nájdem smrť, sladkú smrť v&nbsp;mukách za Teba, a&nbsp;rozplyniem sa v&nbsp;Tebe a&nbsp;naveky budem v&nbsp;Tebe žiť.</p>
     </div>
+    <div class="text" lang="en">
+      <p>Holy Mother of heroes, descend into my heart. Come to me in the storm of Caucasian winds, in the murmur of Carpathian streams, in the thunder of the battles of the glorious conqueror, Father Khmel, in the triumph and roar of the cannons of revolutions, in the joyful pealing of the bells of Saint Sophia. Let my soul be reborn in You, let Your glory shine upon it, for You, Most Holy, are my whole life, for You are all my happiness. Ring out to me with the clank of shackles, with the creak of gallows on gloomy mornings; bring me the cries of those tortured in dungeons, in prisons and in exile. So that my faith may be as firm as granite, so that my strength may grow from resolve, so that I&nbsp;may go boldly into battle as the heroes went for You, Holy One, for Your glory, for Your sacred ideals.</p>
+      <p>So that I&nbsp;may avenge the shame of bondage, the trampled honour, the mockery of Your executioners, the innocent blood of Your tortured children, the noble death of the heroes of the Ukrainian people and of thousands of others whom we do not know and whose bones lie scattered or secretly buried. Burn away with life-giving fire all the weakness in my heart; let me know no fear, let me not know what hesitation is. Strengthen my spirit, steel my will, dwell in my heart, let me grow towards radiant deeds; in those deeds let me find death, a&nbsp;sweet death in torment for You, and I&nbsp;shall dissolve in You and live in You for ever.</p>
+    </div>
+    <div class="text" lang="uk">
+      <p>Україно, Свята Мати Героїв, зійди до серця мого, прилинь бурею вітру кавказького, шумом карпатських ручаїв, боїв славного Завойовника Батька Хмеля, тріумфом і&nbsp;гуком гармат Революції, радісним гомоном Софійських Дзвонів. Нехай душа моя в&nbsp;Тобі відродиться, славою Твоєю опроміниться, бо Ти, Пресвята, все життя моє, бо Ти все моє щастя. Задзвони мені брязкотом кайдан, скрипом шибениць в&nbsp;понурі ранки, принеси мені зойки катованих в&nbsp;льохах і&nbsp;тюрмах і&nbsp;на засланні, щоб віра моя була гранітом, щоб росло завзяття, міць, щоб сміло йшов я&nbsp;в&nbsp;бій так, як ішли герої за Тебе, Свята, за Твою Славу, за Твої Святі Ідеї,</p>
+      <p>щоб помстити ганьбу неволі, потоптану честь, глум катів Твоїх, невинну кров помордованих, геройську смерть героїв Української Нації і&nbsp;тисяч інших незнаних нам, що їх кості порозкидані або тайком загребані. Спали вогнем життєтворчим всю кволість у&nbsp;серці моєму. Страху нехай не знаю я, не знаю, що таке вагання. Скріпи мій дух, загартуй волю, у&nbsp;серці замешкай моєму! Рости мене до ясних чинів. В&nbsp;чинах тих хай знайду я&nbsp;смерть солодку, смерть в&nbsp;муках за Тебе. І&nbsp;розплинуся в&nbsp;Тобі я, і&nbsp;вічно житиму в&nbsp;Тобі.</p>
+    </div>
+    <div class="text" lang="rue">
+      <p>Свята Мати героїв, зыйдь до мого сердця, прилеть ід мі в&nbsp;бурї кавказьскых вітрів, в&nbsp;шумі карпатьскых потоків, в&nbsp;гримлїню боїв славного добывателя, отця Хмеля, в&nbsp;побідній славі і&nbsp;гуку дїл револуцій, в&nbsp;радостнім гомонї дзвонів святой Софії. Най ся в&nbsp;Тобі моя душа знову народить, най ю освітить Твоя слава, бо Ты, Пресвята, єсь цїлый мій жывот, бо Ты єсь вшытко моє щастя. Задзвонь мі бренькотом ланців, скрипотом шыбениць за похмурных ран, принесь мі крикы мученых в&nbsp;підземных темницях, во вязницях і&nbsp;на выгнаню. Жебы моя віра была тверда як ґраніт, жебы з&nbsp;одгодланости росла моя сила, жебы єм сміло ішов до бою так, як ішли герої за Тебе, Свята, за Твою славу, за Твої святы ідеалы.</p>
+      <p>Жебы єм помстив ганьбу неволї, потоптану честь, высміх Твоїх катів, невинну кров Твоїх замученых дїтей, велебну смерть героїв україньского народа і&nbsp;тісячів далшых, котрых не знаме і&nbsp;котрых кости лежать розметаны або потаємно похованы. Спаль жывотворным огнём вшытку слабость в&nbsp;моїм сердцю, най не знам страху і&nbsp;най не знам, што то є&nbsp;ваганя. Посилни мій дух, загартуй мою волю, перебывай в&nbsp;моїм сердцю, дай мі дорости до ясных чінів, най в&nbsp;тых чінах найду смерть, солодку смерть в&nbsp;муках за Тебе, і&nbsp;розпліну ся в&nbsp;Тобі, і&nbsp;навікы буду в&nbsp;Тобі жыти.</p>
+    </div>
   </section>
-  <p class="zaver">Odveká Ukrajina, svätá, mocná, zjednotená!</p>
+  <p class="zaver"><span lang="sk">Odveká Ukrajina, svätá, mocná, zjednotená!</span><span lang="en">Eternal Ukraine, holy, mighty, united!</span><span lang="uk">Відвічна Україно, свята, могутня, соборна!</span><span lang="rue">Одвічна Україна, свята, могутня, зъєднотена!</span></p>
 </main>
 
 <footer>
-  <p>© <span data-year>2026</span> <span lang="uk">Маріан Рунянин</span><span data-modified hidden><span lang="sk">. Naposledy upravené </span><span lang="en">. Last updated </span><time></time></span></p>
+  <p>© <span data-year>2026</span> <span class="vzdy" lang="uk">Маріан Рунянин</span><span data-modified hidden><span lang="sk">. Naposledy upravené </span><span lang="en">. Last updated </span><span lang="uk">. Останнє оновлення </span><span lang="rue">. Послїднїй раз управлене </span><time></time></span></p>
 </footer>
 </body>
 </html>

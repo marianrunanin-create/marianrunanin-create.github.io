@@ -21,7 +21,9 @@
     }
   }
 
-  setLang(root.getAttribute('data-lang') === 'en' ? 'en' : 'sk', false);
+  // Stránka pozná len jazyky, pre ktoré má tlačidlo (podpor.html má aj uk a rue)
+  var start = root.getAttribute('data-lang');
+  setLang(document.querySelector('[data-set-lang="' + start + '"]') ? start : 'sk', false);
   each('[data-set-lang]', function (b) {
     b.addEventListener('click', function () { setLang(b.getAttribute('data-set-lang'), true); });
   });
