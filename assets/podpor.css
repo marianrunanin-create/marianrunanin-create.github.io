@@ -1,0 +1,122 @@
+/* Štýly len pre podpor.html (zvyšok webu používa style.css).
+   Farby: nočná modrá, ktorá na prvý pohľad pôsobí ako čierna, a jedna žltá. */
+
+:root {
+  color-scheme: dark;
+  --noc: #0a131b;
+  --modra: #0f2738;
+  --linka: #234155;
+  --ocel: #8caabd;             /* popisky */
+  --text: #dde6ec;
+  --zlta: #f0d21c;
+  --okraj: clamp(20px, 5vw, 72px);
+  --lavy: 300px;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--noc); color: var(--text); font: 400 17px/1.6 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+
+html[data-lang="sk"] body [lang="en"],
+html[data-lang="en"] body [lang="sk"],
+[hidden] { display: none !important; }
+
+p, h1, h2, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+a, button { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--zlta); outline-offset: 3px; }
+
+.skip { position: absolute; left: -999px; z-index: 9; padding: 6px 12px; background: var(--zlta); color: var(--noc); }
+.skip:focus { left: 8px; top: 8px; }
+
+h1, h2, .podpis, .meno, .zaver { font-family: "Tektur", "Arial Narrow", Arial, sans-serif; }
+.druh, .spat, .jazyk, footer { font-family: "IBM Plex Mono", Menlo, Consolas, monospace; font-size: 14px; color: var(--ocel); }
+
+/* ---------- Hlavička ---------- */
+
+header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 32px; padding: 26px var(--okraj); }
+.podpis { margin-right: auto; font-size: 23px; font-weight: 500; line-height: 1.2; }
+.spat a { text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.spat a:hover { color: var(--zlta); }
+.jazyk button { padding: 0 2px; border: 0; background: none; font: inherit; cursor: pointer; }
+.jazyk button[aria-pressed="true"] { color: var(--zlta); cursor: default; }
+.jazyk button:hover { color: var(--zlta); }
+
+.uvod { padding: clamp(48px, 9vw, 120px) var(--okraj) 0; }
+h1 { font-size: clamp(44px, 9.2vw, 136px); font-weight: 700; line-height: 1; letter-spacing: -.02em; text-wrap: balance; }
+.uvod p { max-width: 620px; margin-top: 28px; font-size: 20px; line-height: 1.5; }
+
+/* Pás výšivky, zámerne sotva viditeľný */
+.uvod::after {
+  content: "";
+  display: block;
+  height: 65px;
+  margin: clamp(48px, 7vw, 88px) calc(-1 * var(--okraj)) 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2260%22 height=%2265%22 viewBox=%220 0 12 13%22 shape-rendering=%22crispEdges%22%3E%3Cpath fill=%22%231d3c51%22 d=%22M0 0h1v1h-1zM1 1h1v1h-1zM11 1h1v1h-1zM2 2h1v1h-1zM10 2h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM1 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM11 5h1v1h-1zM0 6h1v1h-1zM2 6h1v1h-1zM6 6h1v1h-1zM10 6h1v1h-1zM1 7h1v1h-1zM5 7h1v1h-1zM7 7h1v1h-1zM11 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM8 8h1v1h-1zM3 9h1v1h-1zM6 9h1v1h-1zM9 9h1v1h-1zM2 10h1v1h-1zM10 10h1v1h-1zM1 11h1v1h-1zM11 11h1v1h-1zM0 12h1v1h-1z%22/%3E%3C/svg%3E") 50% 0 repeat-x;
+}
+
+/* ---------- Zoznam ---------- */
+
+section { padding: 64px var(--okraj) 0; }
+h2 { font-size: 26px; font-weight: 500; line-height: 1.2; }
+
+.ciele li {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  grid-template-rows: auto 1fr;
+  gap: 4px 32px;
+  padding: 20px 22px 24px;
+  border-top: 1px solid var(--linka);
+}
+.druh { grid-column: 1; }
+.meno { grid-column: 1; font-size: 28px; font-weight: 700; line-height: 1.15; overflow-wrap: anywhere; }
+.meno a { color: var(--zlta); text-decoration: none; }
+.meno a::after { content: ""; position: absolute; inset: 0; }   /* klikateľný je celý riadok */
+.popis { grid-column: 2; grid-row: 1 / span 2; }
+.meno a:focus-visible { outline: 0; }
+.ciele li:hover, .ciele li:focus-within { background: var(--zlta); border-color: var(--zlta); color: var(--noc); clip-path: polygon(0 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%); }
+.ciele li:hover :is(.druh, a), .ciele li:focus-within :is(.druh, a) { color: var(--noc); }
+
+@media (min-width: 1000px) {
+  section { display: grid; grid-template-columns: var(--lavy) minmax(0, 1fr); column-gap: 48px; }
+  section > h2 { padding-top: 20px; }
+}
+
+/* ---------- Text: modré pole, pod ním žlté písmo ---------- */
+
+#ukrajina { margin-top: 88px; padding-top: 56px; padding-bottom: 64px; background: var(--modra); }
+.text { max-width: 1000px; font-size: 18px; line-height: 1.7; }
+.text p + p { margin-top: 1em; }
+#ukrajina > h2 { padding-top: 0; }
+.zaver { padding: 56px var(--okraj) 72px; color: var(--zlta); font-size: clamp(32px, 5.6vw, 84px); font-weight: 700; line-height: 1.08; letter-spacing: -.01em; text-wrap: balance; }
+
+@media (min-width: 1200px) {
+  .text { display: grid; grid-template-columns: 1fr 1fr; column-gap: 48px; }
+  .text p + p { margin-top: 0; }
+}
+
+footer { padding: 18px var(--okraj) 28px; border-top: 1px solid var(--linka); }
+
+/* ---------- Mobil ---------- */
+
+@media (max-width: 700px) {
+  header { gap: 4px 20px; padding-top: 20px; }
+  .podpis { width: 100%; }
+  .spat { margin-right: auto; }
+  .uvod p { font-size: 18px; }
+  section { padding-top: 48px; }
+  h2 { margin-bottom: 18px; }
+  .ciele { margin: 0 calc(-1 * var(--okraj)); }
+  .ciele li { display: block; padding: 16px var(--okraj) 20px; }
+  .meno { margin-bottom: 6px; font-size: 26px; }
+  #ukrajina { margin-top: 56px; padding-bottom: 48px; }
+  .zaver { padding-top: 40px; padding-bottom: 48px; }
+}
+@media (min-width: 701px) and (max-width: 999px) { h2 { margin-bottom: 18px; } }
+
+@media print {
+  body, #ukrajina { background: none; color: #000; }
+  .meno a, .zaver, .druh, footer { color: #000; }
+  .spat, .jazyk, .skip, .uvod::after { display: none; }
+}
