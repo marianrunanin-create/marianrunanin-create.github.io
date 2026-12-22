@@ -18,12 +18,14 @@ html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--noc); color: var(--text); font: 400 17px/1.6 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
 
 /* Zobrazí sa len zvolený jazyk; .lat = SK a EN, .cyr = UK a RUE, .vzdy = nikdy neskrývať */
-html[data-lang="sk"] body [lang]:not([lang="sk"], .vzdy),
-html[data-lang="en"] body [lang]:not([lang="en"], .vzdy),
-html[data-lang="uk"] body [lang]:not([lang="uk"], .vzdy),
-html[data-lang="rue"] body [lang]:not([lang="rue"], .vzdy),
-html:is([data-lang="uk"], [data-lang="rue"]) .lat,
-html:is([data-lang="sk"], [data-lang="en"]) .cyr,
+html[data-lang="sk"] body [lang]:not([lang="sk"]):not(.vzdy),
+html[data-lang="en"] body [lang]:not([lang="en"]):not(.vzdy),
+html[data-lang="uk"] body [lang]:not([lang="uk"]):not(.vzdy),
+html[data-lang="rue"] body [lang]:not([lang="rue"]):not(.vzdy),
+html[data-lang="uk"] .lat,
+html[data-lang="rue"] .lat,
+html[data-lang="sk"] .cyr,
+html[data-lang="en"] .cyr,
 [hidden] { display: none !important; }
 
 p, h1, h2, ul { margin: 0; padding: 0; }
