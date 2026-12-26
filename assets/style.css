@@ -1,228 +1,169 @@
 /* ==========================================================================
    Osobný web – štýly
 
-   Rozloženie: vľavo pevný stĺpec vo farbe Právnickej fakulty UK, vpravo strana
-   s jednou zvislou osou. Naľavo od osi (.m) visia dátumy a popisky, napravo je
-   text – ako v akademickom životopise. Písmo Open Sans ako na webe fakulty.
+   Jeden list papiera na farebnom podklade: hore pás s menom a pracoviskom,
+   pod ním riadok s odkazmi, vľavo text, vpravo úzky stĺpec s kontaktom alebo
+   obsahom stránky. Jedno písmo (Charis SIL), žiadne fotky.
+   Stránka podpor.html má vlastný súbor podpor.css.
    ========================================================================== */
 
 :root {
   color-scheme: light;
-  --farba: #97357c;            /* Právnická fakulta UK */
-  --text: #222;
-  --okraj: #666;               /* dátumy a popisky na okraji */
-  --linka: #ccc;
+  --pas: #0f4a33;              /* pás s menom */
+  --odkaz: #0b6040;
+  --podklad: #dfe1dd;
+  --text: #1d1e1b;
+  --tlmena: #5b6057;           /* dátumy, autori, poznámky */
+  --linka: #cbcfc8;
 
-  --stlpec: 290px;             /* bočný stĺpec */
-  --m: 150px;                  /* okraj s dátumami */
-  --medzera: 28px;             /* medzi okrajom a textom */
-  --riadok: 650px;             /* šírka textu */
-  --navyse: clamp(0px, (100vw - 1300px) / 2, 330px); /* o koľko sa stĺpec rozšíri na veľkých obrazovkách */
+  --list: 1000px;
+  --okraj: 44px;
+  --bok: 226px;                /* pravý stĺpec */
+  --datum: 118px;
 }
 
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-padding-top: 30px; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 20px; }
 
 body {
-  display: grid;
-  grid-template-columns: calc(var(--stlpec) + var(--navyse)) minmax(0, 1fr);
   margin: 0;
-  background: #fff;
+  background: var(--podklad);
   color: var(--text);
-  font: 400 16px/1.65 "Open Sans", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font: 400 17px/1.55 "Charis SIL", Charter, "Bitstream Charter", Cambria, Georgia, serif;
 }
 
 html[data-lang="sk"] body [lang="en"],
 html[data-lang="en"] body [lang="sk"],
 [hidden] { display: none !important; }
 
-a { color: var(--farba); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a { color: var(--odkaz); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { text-decoration-thickness: 2px; }
-a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid #e8a33d; outline-offset: 2px; }
+a:focus-visible, button:focus-visible { outline: 2px solid #c98a00; outline-offset: 2px; }
 
-button { padding: 0; border: 0; background: none; color: var(--farba); font: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; cursor: pointer; }
+button { padding: 0; border: 0; background: none; color: var(--odkaz); font: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; cursor: pointer; }
 button:hover { text-decoration-thickness: 2px; }
 
 .skip { position: absolute; left: -999px; z-index: 9; padding: 6px 12px; background: #fff; }
 .skip:focus { left: 8px; top: 8px; }
 
-/* ---------- Bočný stĺpec ---------- */
+/* ---------- List, pás s menom, odkazy ---------- */
 
-.side {
-  position: sticky;
-  top: 0;
-  display: flex;
-  flex-direction: column;
-  height: 100vh;
-  height: 100dvh;
-  overflow-y: auto;
-  background: var(--farba);
-  color: #fff;
-  --odsad: calc(32px + var(--navyse));
-}
+.list { max-width: var(--list); min-height: 100vh; margin: 0 auto; background: #fff; }
 
-.who { padding: 38px 20px 26px var(--odsad); }
-.name { margin: 0 0 10px; font-size: 29px; font-weight: 300; line-height: 1.15; }
+.pas { padding: 30px var(--okraj) 26px; background: var(--pas); color: #fff; }
+.name { margin: 0; font-size: 31px; font-weight: 700; line-height: 1.2; }
 .name a { color: inherit; text-decoration: none; }
-.post { margin: 0; font-size: 13.5px; line-height: 1.5; }
+.post { margin: 5px 0 0; line-height: 1.45; }
 
-.nav, .sub { margin: 0; padding: 0; list-style: none; }
-.nav a { display: block; padding: 6px 20px 6px var(--odsad); color: #fff; text-decoration: none; }
-.nav a:hover { background: rgba(255, 255, 255, .14); }
-/* aktívna položka = záložka spojená so stranou */
-.nav a[aria-current] { background: #fff; color: var(--farba); font-weight: 700; }
-.sub { padding: 7px 0 9px; }
-.sub a { padding: 3px 20px 3px calc(var(--odsad) + 14px); font-size: 14px; }
-
-.lang { margin: 0; padding: 20px 20px 26px var(--odsad); font-size: 14px; }
-.lang button { color: #fff; }
+.menu { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 30px; padding: 13px var(--okraj) 12px; border-bottom: 1px solid var(--linka); }
+.menu ul { display: flex; flex-wrap: wrap; gap: 4px 26px; margin: 0; padding: 0; list-style: none; }
+.menu li { margin: 0; }
+.menu [aria-current] { color: var(--text); font-weight: 700; text-decoration: none; }
+.lang { margin: 0; }
 .lang button + button { margin-left: 12px; }
-.lang button[aria-pressed="true"] { text-decoration: none; cursor: default; }
+.lang button[aria-pressed="true"] { color: var(--tlmena); text-decoration: none; cursor: default; }
 
-/* Fotka vyplní zvyšok stĺpca až po okraj; keď na ňu nie je miesto, zmizne */
-.photo { flex: 1 1 0; min-height: 0; max-height: 480px; margin-top: auto; container-type: size; }
-.photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 51% 0; }
-@media (min-width: 861px) {
-  @container (max-height: 190px) { .photo img { display: none; } }
-}
+/* ---------- Text a pravý stĺpec ---------- */
 
-/* ---------- Strana ---------- */
+main { display: flow-root; padding: 30px var(--okraj) 0; }
+main > *:not(.bok) { margin-right: calc(var(--bok) + 48px); }
+.bok { float: right; width: var(--bok); font-size: 15px; line-height: 1.5; }
 
-main {
-  width: 100%;
-  max-width: calc(var(--m) + var(--medzera) + var(--riadok) + 48px + 32px);
-  padding: 40px 32px 40px calc(48px + var(--m) + var(--medzera));
-}
+p { margin: 0 0 13px; }
+.title { margin: 0 0 14px; font-size: 27px; font-weight: 700; line-height: 1.25; }
+section { padding-top: 24px; }
+h2 { margin: 0 0 9px; color: var(--pas); font-size: 21px; font-weight: 700; line-height: 1.3; }
+h3 { margin: 20px 0 6px; font-size: 17px; font-weight: 700; }
+b { font-weight: 700; }
 
-p { margin: 0 0 14px; }
+ul, ol { margin: 0 0 13px; padding-left: 21px; }
+li { margin-bottom: 4px; }
 
-.title { margin: 0 0 14px; font-size: 36px; font-weight: 300; line-height: 1.2; }
-.intro { margin-bottom: 8px; }
-.statement { margin: -6px 0 6px; font-size: 29px; font-weight: 300; line-height: 1.38; text-wrap: pretty; }
-
-section { padding-top: 34px; }
-
-/* Nadpis stojí na osi, vľavo od neho hrubá čiara cez celý okraj */
-h2 {
-  position: relative;
-  margin: 0 0 10px;
-  font-size: 21px;
-  font-weight: 700;
-  line-height: 1.35;
-}
-h2::before {
-  content: "";
-  position: absolute;
-  right: calc(100% + var(--medzera));
-  top: .5em;
-  width: var(--m);
-  height: 7px;
-  background: var(--farba);
-}
-h3 { margin: 24px 0 6px; font-size: 16px; font-weight: 700; }
-
-ul, ol { margin: 0 0 14px; padding-left: 22px; }
-li { margin-bottom: 3px; }
-
-/* ---------- Riadky s popiskou na okraji ---------- */
-
-.rows { margin: 4px 0 18px; padding: 0; list-style: none; }
-.row {
-  display: grid;
-  grid-template-columns: var(--m) minmax(0, 1fr);
-  column-gap: var(--medzera);
-  margin: 0 0 9px calc(-1 * (var(--m) + var(--medzera)));
-}
-.m { color: var(--okraj); text-align: right; font-weight: 400; font-variant-numeric: tabular-nums; }
-
-#prax .row, #vzdelanie .row, #ocenenia .row { margin-bottom: 18px; }
-
-/* Kniha: obálka na okraji, vedľa nej text */
-.kniha + .kniha { margin-top: 24px; }
-.kniha img { display: block; width: 100%; height: auto; margin-top: 6px; }
+.bok h2 { margin: 0 0 4px; font-size: 15px; }
+.bok p, .bok ul { margin: 0 0 20px; }
+.bok ul { padding: 0; list-style: none; }
+.bok a { overflow-wrap: anywhere; }
 
 /* ---------- Publikácie ---------- */
 
-.filter { margin-bottom: 26px; padding-bottom: 2px; border-bottom: 1px solid var(--linka); }
-.filter p { margin-bottom: 10px; }
-.filter button[aria-pressed="true"] { color: var(--text); font-weight: 700; text-decoration: none; }
-.filter input { width: 240px; max-width: 100%; margin: 0 10px 0 4px; padding: 4px 7px; border: 1px solid #999; border-radius: 0; background: #fff; color: inherit; font: inherit; }
-.count { color: var(--okraj); white-space: nowrap; }
+.refs { margin: 0 0 13px; padding: 0; list-style: none; }
+.refs li { margin-bottom: 12px; }
+.udaje { color: var(--tlmena); font-size: 15.5px; line-height: 1.5; }
+.udaje button { font-size: inherit; }
+.abstract { margin: 5px 0 0; font-size: 15.5px; }
 
-.year { margin-bottom: 22px; }
-.year h3 { margin: 0; font-size: 21px; font-weight: 300; line-height: 1.25; }
-.refs { margin: 0; padding: 0; list-style: none; }
-.refs li { margin-bottom: 13px; }
-.abstract { margin: 6px 0 0; padding-left: 22px; font-size: 15px; }
-.tools { white-space: nowrap; }
-.small { font-size: 14px; color: var(--okraj); }
-b { font-weight: 600; }
+.kniha { display: grid; grid-template-columns: 92px minmax(0, 1fr); column-gap: 20px; margin-bottom: 20px; }
+.kniha img { display: block; width: 100%; height: auto; margin-top: 5px; }
+.kniha p { margin-bottom: 5px; }
+
+/* ---------- Riadky s dátumom ---------- */
+
+.rows { margin: 0 0 13px; padding: 0; list-style: none; }
+.row { display: grid; grid-template-columns: var(--datum) minmax(0, 1fr); column-gap: 18px; margin: 0 0 8px; }
+.m { color: var(--tlmena); font-weight: 400; font-variant-numeric: tabular-nums; }
+.year { margin-bottom: 14px; }
+.year h3 { margin: 0; }
+.year, .p-publikacie .rows .row { --datum: 92px; }
+.p-kariera { --datum: 162px; }
+.nw { white-space: nowrap; }
 
 /* ---------- Tabuľky a definície ---------- */
 
-table { width: 100%; margin: 6px 0 16px; border-collapse: collapse; }
-th, td { padding: 7px 16px 7px 0; border-bottom: 1px solid var(--linka); text-align: left; vertical-align: top; font-weight: 400; }
-thead th { border-bottom: 2px solid var(--text); font-weight: 700; }
+table { width: 100%; margin: 4px 0 14px; border-collapse: collapse; }
+th, td { padding: 6px 16px 6px 0; border-bottom: 1px solid var(--linka); text-align: left; vertical-align: top; font-weight: 400; }
+thead th { font-weight: 700; }
 th:last-child, td:last-child { padding-right: 0; }
 
-.defs { margin: 0 0 16px; }
+.defs { margin: 0 0 14px; }
 .defs dt { font-weight: 700; }
-.defs dd { margin: 0 0 14px; }
+.defs dd { margin: 0 0 13px; }
 
-footer { margin-top: 44px; padding-top: 12px; border-top: 1px solid var(--linka); font-size: 14px; color: var(--okraj); }
+.small { color: var(--tlmena); font-size: 15px; }
+
+footer { clear: both; margin-top: 40px; padding: 14px 0 30px; border-top: 1px solid var(--linka); color: var(--tlmena); font-size: 15px; }
+main > footer:not(.bok) { margin-right: 0; }
 footer p { margin: 0; }
 
 /* ---------- Menšie obrazovky ---------- */
 
-@media screen and (max-width: 1120px) {
-  :root { --stlpec: 250px; --m: 112px; --medzera: 22px; }
-  .side { --odsad: 24px; }
+@media screen and (max-width: 800px) {
+  :root { --okraj: 20px; --datum: 104px; }
+  body { font-size: 16.5px; }
+  .pas { padding: 22px var(--okraj) 19px; }
   .name { font-size: 26px; }
-  main { padding-left: calc(28px + var(--m) + var(--medzera)); }
+  .post { font-size: 15.5px; }
+
+  /* kontakt príde hneď za úvodný text, obsah stránky pred prvú časť */
+  main { display: flex; flex-direction: column; padding-top: 22px; }
+  main > *:not(.bok) { margin-right: 0; }
+  main > .uvod { order: -2; }
+  .bok { float: none; order: -1; width: 100%; margin-top: 8px; padding: 14px 0 0; border-top: 1px solid var(--linka); border-bottom: 1px solid var(--linka); font-size: 15.5px; }
+  .bok p, .bok ul { margin-bottom: 14px; }
+  .p-home .bok { display: grid; grid-template-columns: 1fr 1fr; column-gap: 20px; }
+  .p-home .bok .siroke { grid-column: 1 / -1; }
+  main > .title { order: -2; margin-bottom: 4px; }
+  .obsah { margin: 8px 0 18px; padding: 0; border-top: 0; }
+  .obsah ul { columns: 2; column-gap: 20px; }
+
+  .kniha { grid-template-columns: 74px minmax(0, 1fr); column-gap: 16px; }
 }
 
-@media screen and (max-width: 860px) {
-  body { display: block; }
-
-  .side { position: relative; display: block; height: auto; overflow: visible; --odsad: 20px; }
-  .who { padding: 22px 20px 18px; }
-  .p-home .who { min-height: 176px; padding-right: 150px; }
-  .photo { display: none; }
-  .p-home .photo { display: block; position: absolute; top: 0; right: 0; width: 132px; height: 176px; max-height: none; }
-
-  .nav { display: grid; grid-template-columns: 1.2fr 1fr; border-top: 1px solid rgba(255, 255, 255, .35); }
-  .nav > li { margin: 0; border-bottom: 1px solid rgba(255, 255, 255, .35); }
-  .nav > li:nth-child(odd) { border-right: 1px solid rgba(255, 255, 255, .35); }
-  .nav > li > a { padding: 10px 8px 10px 20px; font-size: 15px; }
-  .sub { display: none; }
-  .lang { padding: 12px 20px 14px; }
-
-  main { max-width: 700px; padding: 28px 20px 32px; }
-  .statement { margin-top: 0; font-size: 23px; }
-  .title { font-size: 30px; }
-  section { padding-top: 26px; }
-  h2::before { display: none; }
-  h2 { padding-top: 10px; border-top: 7px solid var(--farba); }
-
-  .row { display: block; margin-left: 0; margin-bottom: 13px; }
-  .m { text-align: left; font-size: 14px; }
-  .kniha { display: flow-root; }
-  .kniha .m { float: left; width: 104px; margin: 0 16px 6px 0; }
-  .year h3 { margin-bottom: 6px; }
+@media screen and (max-width: 480px) {
+  .row { display: block; margin-bottom: 11px; }
+  .m { font-size: 15px; }
+  .year h3.m { margin-bottom: 4px; font-size: 17px; font-weight: 700; }
 }
 
-/* ---------- Tlač: stránka Kariéra sa vytlačí ako životopis ---------- */
+/* ---------- Tlač ---------- */
 
 @media print {
-  body { display: block; font-size: 10pt; line-height: 1.45; }
-  .side { position: static; display: block; height: auto; background: none; color: #000; }
-  :root { --m: 105px; --medzera: 18px; }
-  .who { padding: 0 0 6pt calc(var(--m) + var(--medzera)); }
-  nav, .lang, .photo, .filter, .skip, .tools { display: none !important; }
-  main { max-width: none; padding: 0 0 0 calc(var(--m) + var(--medzera)); }
-  h2::before { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
-  section { padding-top: 12pt; }
-  .row, table, .defs dd { break-inside: avoid; }
-  h2 { break-after: avoid; font-size: 13pt; }
+  body { background: none; font-size: 10.5pt; line-height: 1.4; }
+  .pas { padding: 0 0 8pt; background: none; color: #000; }
+  .menu, .skip, .obsah, .udaje button { display: none !important; }
+  main { padding: 0; }
+  main > *:not(.bok) { margin-right: 0; }
+  .p-home .bok { float: none; width: auto; }
+  .row, .refs li, .kniha { break-inside: avoid; }
+  h2 { break-after: avoid; color: #000; }
   a { color: inherit; text-decoration: none; }
 }

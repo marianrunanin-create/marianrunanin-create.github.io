@@ -48,45 +48,6 @@
     if (today > el.getAttribute('data-expires')) el.hidden = true;
   });
 
-  /* ---------- Publikácie: téma a vyhľadávanie ---------- */
-
-  var pubs = document.querySelector('[data-pubs]');
-  if (pubs) {
-    var search = document.querySelector('[data-pub-search]');
-    var active = 'all';
-
-    // Vyhľadávanie ignoruje diakritiku a veľké písmená („sudov“ nájde „súdov“)
-    var norm = function (s) { return s.toLowerCase().replace(/\u00a0/g, ' ').normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
-
-    var apply = function () {
-      var q = norm(search.value.trim());
-      var shown = 0;
-      Array.prototype.forEach.call(pubs.querySelectorAll('.year'), function (year) {
-        var n = 0;
-        Array.prototype.forEach.call(year.querySelectorAll('.pub'), function (pub) {
-          var ok = (active === 'all' || pub.getAttribute('data-topic').split(' ').indexOf(active) !== -1) &&
-                   (!q || norm(pub.textContent).indexOf(q) !== -1);
-          pub.hidden = !ok;
-          if (ok) n++;
-        });
-        year.hidden = n === 0;
-        shown += n;
-      });
-      document.querySelector('[data-pub-count]').textContent = shown;
-      document.querySelector('[data-pub-empty]').hidden = shown !== 0;
-    };
-
-    each('[data-filter]', function (b) {
-      b.addEventListener('click', function () {
-        active = b.getAttribute('data-filter');
-        each('[data-filter]', function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-        apply();
-      });
-    });
-    search.addEventListener('input', apply);
-    apply();
-  }
-
   /* ---------- Kopírovanie citácie ---------- */
 
   function copy(text) {
